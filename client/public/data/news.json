@@ -1,5 +1,164 @@
 [
   {
+    "id": 2161686,
+    "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+    "description": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+    "url": "https://www.qbitai.com/2026/12/514115.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-01T04:01:15.000Z",
+    "createdAt": "2026-12-01T10:26:23.191Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Quantum Technology",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161688,
+    "title": "阿里的 Qwen4-Max 能当我们的炒股搭子吗？我们真金白银做了一场测试",
+    "description": "让四家国产大模型同样的金融分析任务：只有 Qwen4-Max 默认档的 Excel 打开重算无错误值，DeepSeek 最便宜，Kimi 最慢也最贵。 作者丨 Rhea 编辑丨李娜 岑峰 11 月 16 日下午，我们的一位编辑在手机银行里买了 2,000 块钱的黄金，成交价 828.44 元一克，到手 2.4142 克。 今年黄金市场的行情并不太好。上海黄金交易所的 Au99.99 从 1 月底的高点跌去了约三分之一，沪深 300 也比年内高点跌去了两成多。(公众号：雷峰网) 正巧同一天，阿里的 Qwen4-Max 正式上线。官方博客的标题叫“Your New Teammate Has Arrived”（你的新同事来了），其中专门展示了一项金融投研任务：模型调用 90 个 MCP 工具，从多个市场获取数据，完成沪深 300 股指衍生品分析，最后交出一份 Excel 底稿和一份可以直接修改的 PPT，每个数字都有出处。 Qwen4-Max 官方博客「金融 、法律、医疗落地实践」一节 既然阿里把 Qwen4-Max 称作“新同事”，我们干脆让它来投研组上一次班。 我们照着官方的金融投研案例出了几道题，拉着Qwen4-Max 和 腾讯混元 Hy4、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 一起对比，看看几家模型究竟能把活做到什么程度。最后，再请它们预测一下编辑这 2.4 克黄金一周后值多少钱。 测试中出现了一个有意思的结果：四家模型的核心计算基本都对，但把交来的 Excel 真正打开、完整重算一遍，问题就出现了。股指期货这道题， 五份底稿里只有 Qwen4-Max 默认档没有错误值 ；另一道面向普通股民的题目，情况也差不多。更意外的是，Qwen4-Max 思考档位更高的 xhigh，在部分交付细节上反而不如默认档。 至于成本，四道题下来，Qwen4-Max 花了 30.5 元，比 DeepSeek 贵了将近九倍。它到底贵在哪里，又值不值得花这笔钱，是我们这次更想弄清楚的事。 01 Qwen4-Max， 这次想当你的“新同事” Qwen4-Max 是阿里 11 月 16 日正式发布的新一代旗舰基座模型。官方博客的标题叫 Your New Teammate Has Arrived，意思是\"你的新同事来了\"：它面向真实任务做了深度优化，能调用专业工",
+    "url": "https://www.leiphone.com/category/yanxishe/h6FZKAt9ssx3vNvZ.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-01T02:50:00.000Z",
+    "createdAt": "2026-12-01T10:26:35.464Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161679,
+    "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+    "description": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+    "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-11-30T21:00:00.000Z",
+    "createdAt": "2026-12-01T10:26:17.951Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161684,
+    "title": "Just one magnet 'opens up a fundamentally new way of controlling robots'",
+    "description": "Princeton researchers have found a way to control origami-inspired 'soft' robots in a surprisingly simple manner.",
+    "url": "https://www.princeton.edu/news/2026/11/30/just-one-magnet-opens-fundamentally-new-way-controlling-robots",
+    "imageUrl": null,
+    "source": "Princeton",
+    "categoryId": null,
+    "publishedAt": "2026-11-30T18:36:46.000Z",
+    "createdAt": "2026-12-01T10:26:20.937Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161682,
+    "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+    "description": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
+    "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "imageUrl": null,
+    "source": "Microsoft Research",
+    "categoryId": null,
+    "publishedAt": "2026-11-30T17:00:54.000Z",
+    "createdAt": "2026-12-01T10:26:19.325Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161685,
+    "title": "Catching AI’s Mistakes Is a Mental Burden – and a Drag on Productivity",
+    "description": "&lt;span&gt;Catching AI’s Mistakes Is a Mental Burden – and a Drag on Productivity&lt;/span&gt; &lt;span&gt;&lt;a title=\"View user profile.\" href=\"https://news.gatech.edu/user/1\"&gt;Superadmin&lt;/a&gt;&lt;/span&gt; &lt;span&gt;&lt;time datetime=\"2026-11-30T10:47:32-05:00\" title=\"Monday, November 30, 2026 - 10:47\"&gt;Mon, 11/30/2026 - 10:47&lt;/time&gt; &lt;/span&gt; &lt;div&gt;&lt;div&gt;&lt;p&gt;By now, almost everyone has asked an AI agent a question, only to realize that the answer seems not quite right. Something might be missing or wrong or out of date. An executive assistant told me she uses AI tools for drafting itineraries and briefings, but she’s caught enough issues that she now builds time into her workflow to thoroughly check for inaccuracies and biases.&lt;/p&gt;&lt;p&gt;Therein lies the catch: AI responses can improve productivity, but the gains are often countered by time and mental energy spent determining whether the output is accurate and appropriate. This is the &lt",
+    "url": "https://news.gatech.edu/news/2026/11/16/catching-ais-mistakes-mental-burden-and-drag-productivity",
+    "imageUrl": null,
+    "source": "Georgia Tech",
+    "categoryId": null,
+    "publishedAt": "2026-11-30T15:47:32.000Z",
+    "createdAt": "2026-12-01T10:26:21.231Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Policy & Society",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161683,
+    "title": "Behind the Mask: SURF Student Research Applies Cybersecurity Solution for Handling Sensitive Data",
+    "description": "&lt;p&gt; &lt;img loading=\"lazy\" src=\"https://www.cmu.edu/news/sites/default/files/styles/listings_desktop_1x_/public/2026-11/261008D_SURF_Diya_Krishnan_JS79.jpg.webp?h=c9720776&amp;itok=rG7mYVJr\" width=\"900\" height=\"508\" alt=\"A woman sitting in a red upholstered chair turns toward the camera away from the desk in front of her where her laptop and a stack of board games sits.\"&gt; &lt;/p&gt; Diya Krishnan, a junior studying computer science at Carnegie Mellon University, is developing a cybersecurity framework that addresses privacy concerns by transferring data in a way that no one, not even administrators at the highest level, can see individual pieces of data, fully protecting the anonymity of all respondents.",
+    "url": "https://www.cmu.edu/news/stories/archives/2026/november/behind-the-mask-surf-student-research-applies-cybersecurity-solution-for-handling-sensitive-data",
+    "imageUrl": null,
+    "source": "Carnegie Mellon",
+    "categoryId": null,
+    "publishedAt": "2026-11-30T15:03:33.000Z",
+    "createdAt": "2026-12-01T10:26:20.462Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161687,
+    "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+    "description": "加速布局国产化推理服务新赛道",
+    "url": "https://www.qbitai.com/2026/11/513872.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-11-30T07:03:30.000Z",
+    "createdAt": "2026-12-01T10:26:23.191Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161680,
+    "title": "A new model helps AI and humans team up effectively",
+    "description": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+    "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-11-30T05:00:00.000Z",
+    "createdAt": "2026-12-01T10:26:17.952Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161676,
     "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
     "description": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency&#8217;s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company&#8217;s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday [&#8230;]",
@@ -1634,6 +1793,23 @@
     "categoryId": null,
     "publishedAt": "2026-11-15T02:00:00.000Z",
     "createdAt": "2026-11-16T01:36:09.018Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161681,
+    "title": "Arianna Doss and Akorfa Dagadu ’26 named 2027 Rhodes Scholars",
+    "description": "Doss and Dagadu will begin postgraduate studies at Oxford University next fall.",
+    "url": "https://news.mit.edu/2026/arianna-doss-akorfa-dagadu-named-2027-rhodes-scholars-1114",
+    "imageUrl": null,
+    "source": "MIT Education",
+    "categoryId": null,
+    "publishedAt": "2026-11-15T02:00:00.000Z",
+    "createdAt": "2026-12-01T10:26:17.976Z",
     "language": "en",
     "region": "Global",
     "topic": "Education & Future Skills",

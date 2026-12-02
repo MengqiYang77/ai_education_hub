@@ -1,5 +1,150 @@
 [
   {
+    "id": 2161694,
+    "title": "This groundbreaking satellite aims to map the entire UV sky. Berkeley scientists are building it.",
+    "description": "The $590 million UltraViolet EXplorer, or UVEX mission, is managed by the Space Sciences Lab. As Berkeley astronomers plan observations, SSL engineers are building a massive clean room to assemble and calibrate the telescope. The post This groundbreaking satellite aims to map the entire UV sky. Berkeley scientists are building it. appeared first on Berkeley News .",
+    "url": "https://news.berkeley.edu/2026/12/02/this-groundbreaking-satellite-aims-to-map-the-entire-uv-sky-berkeley-scientists-are-building-it/",
+    "imageUrl": null,
+    "source": "Berkeley News",
+    "categoryId": null,
+    "publishedAt": "2026-12-02T15:50:00.000Z",
+    "createdAt": "2026-12-02T17:16:37.722Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161696,
+    "title": "ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153",
+    "description": "模型先将一句设计需求拆解为版式、文字和素材规划，再将设计实现为可编辑的 HTML/CSS 代码，并根据实际渲染效果不断修正。 作者丨 张岂萍 编辑丨 张 驰 AI生成一张海报，看起来已经不算难。真正麻烦的是，生成之后还要修改。 问题在于，现有的生成方法各有短板。文生图模型生成的通常是一张完整的图片，文字、背景和装饰元素融合在一起， 缺少可以单独修改的结构 。而传统布局生成方法虽然保留了文字和图片的位置、大小等信息，却又难以呈现渐变、阴影、滤镜等复杂视觉效果。 获评 ACM MM 2026 最佳论文 的《DesignAsCode: Bridging Structural Editability and Visual Fidelity in Graphic Design Generation》，尝试用 HTML 和 CSS 作为平面设计的底层表示，让文字、图片和布局保留独立的编辑结构，并通过视觉反馈进一步优化生成效果。 论文地址： https://arxiv.org/abs/2602.17690 11月23日，在 GAIR PaperMic 分享会上，论文第一作者、北京大学在读学生刘子源介绍了这项工作。 他将整个生成过程拆成 Plan、Implement、Reflect 三个阶段，让模型先理解设计需求、组织素材和布局，再生成 HTML 代码，最后根据实际渲染效果进行视觉优化。 以下内容根据分享内容编辑整理，并按阅读逻辑调整了部分顺序。 01 文生图和布局生成， 各有优势，也各有局限 目前，AI平面设计生成主要有两条技术路线。 第一条是直接使用文生图模型生成像素图。 这类方法的优势是视觉表现力比较强，背景、文字和装饰元素能够形成比较协调的整体。但它的问题也很明显：生成结果通常是一张完整图片，缺少独立的可编辑结构。 例如，一张海报上的活动日期发生变化，用户只想修改其中几个数字，传统的像素生成方法可能需要重新请求模型生成，修改过程中还可能影响周围的背景和装饰。 第二条是基于 Layout 的布局生成方法。 这类方法通常将文字、图片等元素表示成位置、大小和其他属性，再把不同素材组合起来。它能够保留元素之间的结构关系，但视觉表现受到表示方式的限制。 比如，使用 JSON 描述设计时，通常可以记录元素的 Bounding Box（边界框），却难以充分表达混合模式、高光、渐变、滤镜和",
+    "url": "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-02T09:37:00.000Z",
+    "createdAt": "2026-12-02T17:16:42.463Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161691,
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "description": "&lt;!-- twitter --&gt; &lt;meta name=\"twitter:title\" content=\"Delete the Paper, Beat the Authors: Introducing FrontierCS 2\" /&gt; &lt;meta name=\"twitter:card\" content=\"summary_large_image\" /&gt; &lt;meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png\" /&gt; &lt;meta name=\"keywords\" content=\"FrontierCS, benchmark, coding agents, AI for research, computer science R&amp;D, agent evaluation\" /&gt; &lt;meta name=\"description\" content=\"We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them.\" /&gt; &lt;meta name=\"author\" content=\"The FrontierCS Team\" /&gt; &lt;p style=\"text-align:center;\"&gt; &lt;i&gt;We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them",
+    "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "createdAt": "2026-12-02T17:16:15.570Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161695,
+    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "description": "万亿参数，2200 Token/s",
+    "url": "https://www.qbitai.com/2026/12/514404.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-02T06:22:10.000Z",
+    "createdAt": "2026-12-02T17:16:39.400Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161689,
+    "title": "Children, AI, and chatbots",
+    "description": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+    "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-01T22:00:00.000Z",
+    "createdAt": "2026-12-02T17:16:14.930Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Policy & Society",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161690,
+    "title": "A new form of memory helps robots learn complex skills",
+    "description": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-01T21:35:00.000Z",
+    "createdAt": "2026-12-02T17:16:14.930Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161692,
+    "title": "NASA Launches Foundation Model to Support Medical Research",
+    "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+    "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-01T20:00:48.000Z",
+    "createdAt": "2026-12-02T17:16:17.287Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161693,
+    "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+    "description": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-01T17:00:05.000Z",
+    "createdAt": "2026-12-02T17:16:17.287Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161686,
     "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
     "description": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",

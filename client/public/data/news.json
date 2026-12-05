@@ -1,5 +1,113 @@
 [
   {
+    "id": 2161704,
+    "title": "Sols 5091-5096: The Little Camera That Could",
+    "description": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+    "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-05T00:20:06.000Z",
+    "createdAt": "2026-12-05T03:23:01.932Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161705,
+    "title": "Artemis III Crew Inspects Orion",
+    "description": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests [&#8230;]",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-04T17:19:39.000Z",
+    "createdAt": "2026-12-05T03:23:01.932Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161703,
+    "title": "Video Friday: The Robot You’ll Want to Hug",
+    "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots. Developed with industrial design consultancy Heirloom, Ardan has been designed as “the robot you’ll want to hug.” [ Verne ] Thanks, Simon! From Kento Kawaharazuka at the University of Tokyo: “I’m writing to introduce our new anatomically inspired face robot, recently accepted at Humanoids 2026. Our robot re-creates the human facial structure, including bones, 65 artificial muscles, and silicone skin, based on 3D anatomical data. By manually pulling the muscle ",
+    "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "imageUrl": null,
+    "source": "IEEE Spectrum Robotics",
+    "categoryId": null,
+    "publishedAt": "2026-12-04T17:00:01.000Z",
+    "createdAt": "2026-12-05T03:23:01.741Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161708,
+    "title": "Why our brains fall for fast, easy rewards — and how to reclaim the meaning we miss",
+    "description": "UC Berkeley psychologist Keanan Joyner explains how apps, fast food and AI hijack our ancient survival instincts, and why planning ahead beats pure willpower. The post Why our brains fall for fast, easy rewards — and how to reclaim the meaning we miss appeared first on Berkeley News .",
+    "url": "https://news.berkeley.edu/2026/12/04/why-our-brains-fall-for-fast-easy-rewards/",
+    "imageUrl": null,
+    "source": "Berkeley News",
+    "categoryId": null,
+    "publishedAt": "2026-12-04T16:42:31.000Z",
+    "createdAt": "2026-12-05T03:23:03.754Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161706,
+    "title": "NASA, Italy to Provide Update on Moon Base Plans",
+    "description": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-04T15:22:27.000Z",
+    "createdAt": "2026-12-05T03:23:01.932Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161707,
+    "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+    "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond [&#8230;]",
+    "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-04T15:01:22.000Z",
+    "createdAt": "2026-12-05T03:23:01.932Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161701,
     "title": "Could AI be used to predict pregnancy complications?",
     "description": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",

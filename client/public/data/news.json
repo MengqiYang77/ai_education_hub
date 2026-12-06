@@ -1,5 +1,56 @@
 [
   {
+    "id": 2161714,
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "description": "Anthropic公开历代Claude训练底牌",
+    "url": "https://www.qbitai.com/2026/12/515539.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-05T09:19:34.000Z",
+    "createdAt": "2026-12-06T02:59:53.771Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161715,
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "description": "1999年，Agent就得有记忆了",
+    "url": "https://www.qbitai.com/2026/12/515519.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-05T09:13:19.000Z",
+    "createdAt": "2026-12-06T02:59:53.771Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161709,
+    "title": "Fantastic ML Discoveries and Where to Find Them",
+    "description": "&lt;meta name=\"twitter:title\" content=\"Fantastic ML Discoveries and Where to Find Them\" /&gt; &lt;meta name=\"twitter:card\" content=\"summary_large_image\" /&gt; &lt;meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg\" /&gt; &lt;p&gt;Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML.&lt;/p&gt; &lt;p&gt;We built &lt;a href=\"https://fantastic-ml.com\"&gt;FantasticML&lt;/a&gt; to supply that verification: an expert-verified benchmark of 48 tasks at the active frontier of ML research, whose questions are among the m",
+    "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-12-05T09:00:00.000Z",
+    "createdAt": "2026-12-06T02:59:48.998Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161704,
     "title": "Sols 5091-5096: The Little Camera That Could",
     "description": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
@@ -108,6 +159,24 @@
     ]
   },
   {
+    "id": 2161710,
+    "title": "BAIR at NeurIPS 2026",
+    "description": "&lt;!-- twitter --&gt; &lt;meta name=\"twitter:title\" content=\"BAIR at NeurIPS 2026\" /&gt; &lt;meta name=\"twitter:card\" content=\"summary_large_image\" /&gt; &lt;!-- PRODUCTION: &lt;meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg\"&gt; --&gt; &lt;meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg\" /&gt; &lt;meta name=\"keywords\" content=\"NeurIPS, machine learning, conference, schedule, BAIR\" /&gt; &lt;meta name=\"description\" content=\"BAIR at NeurIPS 2026: a day-by-day schedule of Berkeley faculty, student and postdoc research, December 6–13 in Sydney, Atlanta and Paris, with full author lists.\" /&gt; &lt;meta name=\"author\" content=\"Berkeley AI Research Editors\" /&gt; &lt;p style=\"text-align:center;\"&gt;&lt;img class=\"conf-card\" src=\"https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg\" alt=\"The NeurIPS logo: an arc of purple, neuron-like connected dots beside the word",
+    "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-12-04T09:00:00.000Z",
+    "createdAt": "2026-12-06T02:59:48.998Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161701,
     "title": "Could AI be used to predict pregnancy complications?",
     "description": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
@@ -173,6 +242,24 @@
     "language": "en",
     "region": "Global",
     "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161711,
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "description": "&lt;!-- twitter --&gt; &lt;meta name=\"twitter:title\" content=\"Delete the Paper, Beat the Authors: Introducing FrontierCS 2\" /&gt; &lt;meta name=\"twitter:card\" content=\"summary_large_image\" /&gt; &lt;meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/fcs2/fcs2-social.png\" /&gt; &lt;meta name=\"keywords\" content=\"FrontierCS, benchmark, coding agents, AI for research, computer science R&amp;D, agent evaluation\" /&gt; &lt;meta name=\"description\" content=\"We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them.\" /&gt; &lt;meta name=\"author\" content=\"Hanchen Li and The FrontierCS Team\" /&gt; &lt;p&gt;FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delet",
+    "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-12-03T09:00:00.000Z",
+    "createdAt": "2026-12-06T02:59:48.998Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
     "contentFormats": [
       "Short Video",
       "WeChat Deep Dive"
@@ -264,6 +351,25 @@
     "region": "Global",
     "topic": "Chips & Compute",
     "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161712,
+    "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+    "description": "&lt;!-- twitter --&gt; &lt;meta name=\"twitter:title\" content=\"How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference\" /&gt; &lt;meta name=\"twitter:card\" content=\"summary_large_image\" /&gt; &lt;meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/peel/card.jpg\" /&gt; &lt;meta name=\"keywords\" content=\"robot manipulation, imitation learning, human preference, reward learning, residual policy, force control\" /&gt; &lt;meta name=\"description\" content=\"A two-stage framework that combines force-aware imitation learning with preference-based finetuning, so a robot can peel produce with a real kitchen knife.\" /&gt; &lt;meta name=\"author\" content=\"Toru Lin, Shuying Deng, Zhao-Heng Yin, Pieter Abbeel, Jitendra Malik\" /&gt; &lt;p&gt;Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult?&lt;/p&gt; &lt;!--more--&",
+    "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "createdAt": "2026-12-06T02:59:48.998Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
       "Short Video",
       "WeChat Deep Dive"
     ]
@@ -2846,6 +2952,25 @@
     "categoryId": null,
     "publishedAt": "2026-11-09T09:00:00.000Z",
     "createdAt": "2026-11-10T03:58:26.119Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161713,
+    "title": "BAIR at CoRL 2026",
+    "description": "&lt;!-- twitter --&gt; &lt;meta name=\"twitter:title\" content=\"BAIR at CoRL 2026\" /&gt; &lt;meta name=\"twitter:card\" content=\"summary_large_image\" /&gt; &lt;!-- PRODUCTION: &lt;meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/bair-at-corl-2026/cover.jpg\"&gt; --&gt; &lt;meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/bair-at-corl-2026/cover.jpg\" /&gt; &lt;meta name=\"keywords\" content=\"CoRL, robot learning, conference, schedule, BAIR\" /&gt; &lt;meta name=\"description\" content=\"BAIR at CoRL 2026: a day-by-day schedule of Berkeley faculty, student and postdoc research, November 9–12 in Austin, with full author lists.\" /&gt; &lt;meta name=\"author\" content=\"Berkeley AI Research Editors\" /&gt; &lt;p style=\"text-align:center;\"&gt;&lt;img class=\"conf-card\" src=\"https://bair.berkeley.edu/static/blog/bair-at-corl-2026/cover.jpg\" alt=\"The CoRL 2026 logo: the letters C, R and L in burnt orange, with the O drawn as a circular emblem of a city skyline a",
+    "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-11-09T09:00:00.000Z",
+    "createdAt": "2026-12-06T02:59:48.998Z",
     "language": "en",
     "region": "Global",
     "topic": "Robotics & Embodied AI",

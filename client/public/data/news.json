@@ -1,5 +1,200 @@
 [
   {
+    "id": 2161718,
+    "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+    "description": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T20:31:11.000Z",
+    "createdAt": "2026-12-08T07:25:56.950Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161721,
+    "title": "Navigating AI in schools is tough. A new Harvard project aims to help.",
+    "description": "Initiative offers teachers research-backed guidance on how technology can boost or impair learning",
+    "url": "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
+    "imageUrl": null,
+    "source": "Harvard Gazette",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T18:09:03.000Z",
+    "createdAt": "2026-12-08T07:25:57.251Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161722,
+    "title": "Using spatial AI to create the cities of tomorrow",
+    "description": "College of Environmental Design researchers are harnessing computer vision, neural networks, and computational design to better understand — and improve — our built environment. The post Using spatial AI to create the cities of tomorrow appeared first on Berkeley News .",
+    "url": "https://ced.berkeley.edu/news/spatial-ai-supercharging-research-to-create-the-cities-of-tomorrow",
+    "imageUrl": null,
+    "source": "Berkeley News",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T17:55:21.000Z",
+    "createdAt": "2026-12-08T07:25:57.377Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161719,
+    "title": "Satellites in the Thermosphere",
+    "description": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
+    "url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T17:00:00.000Z",
+    "createdAt": "2026-12-08T07:25:56.950Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161720,
+    "title": "The Surprising Ways Social Media and AI Impact Users On and Offline",
+    "description": "&lt;p&gt; &lt;img loading=\"lazy\" src=\"https://www.cmu.edu/news/sites/default/files/styles/listings_desktop_1x_/public/2026-12/261104B_Steve_Rathje_Lab446.jpg.webp?h=cd0c4040&amp;itok=Rgxaj1vV\" width=\"900\" height=\"508\" alt=\"Steve Rathje\"&gt; &lt;/p&gt; While social media and artificial intelligence have become an integral part of many people’s lives, researchers are still trying to understand the nuances of how the technology impacts human behavior in online settings and in the real world. At Carnegie Mellon University, one researcher is taking those questions a step further.",
+    "url": "https://www.cmu.edu/news/stories/archives/2026/december/the-surprising-ways-social-media-and-ai-impact-users-on-and-offline",
+    "imageUrl": null,
+    "source": "Carnegie Mellon",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T15:55:32.000Z",
+    "createdAt": "2026-12-08T07:25:57.203Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161723,
+    "title": "Georgia Tech Researchers Show How to Design More Accessible AI",
+    "description": "&lt;span&gt;Georgia Tech Researchers Show How to Design More Accessible AI&lt;/span&gt; &lt;span&gt;&lt;a title=\"View user profile.\" href=\"https://news.gatech.edu/user/1\"&gt;Superadmin&lt;/a&gt;&lt;/span&gt; &lt;span&gt;&lt;time datetime=\"2026-12-07T09:28:31-05:00\" title=\"Monday, December 7, 2026 - 09:28\"&gt;Mon, 12/07/2026 - 09:28&lt;/time&gt; &lt;/span&gt; &lt;div&gt;&lt;p&gt;Artificial intelligence (AI) is embedded in everything from map apps to classroom learning tools. But who is that AI built for? Blind and visually impaired (BVI) users are often left out of the design process, but new Georgia Tech research puts their perspectives at the center.&lt;/p&gt;&lt;p&gt;While many generative AI tools focus on generating responses to user questions, BVI learners also need interactive, nonvisual ways to navigate and understand how the AI works. So, researchers worked with BVI high school students to determine what they needed in AI assistants designed for expressive computer science learn",
+    "url": "https://news.gatech.edu/news/2026/12/03/georgia-tech-researchers-show-how-design-more-accessible-ai",
+    "imageUrl": null,
+    "source": "Georgia Tech",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T14:28:31.000Z",
+    "createdAt": "2026-12-08T07:25:57.448Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161724,
+    "title": "A Shared Mission for Georgia’s Coast",
+    "description": "&lt;span&gt;A Shared Mission for Georgia’s Coast&lt;/span&gt; &lt;span&gt;&lt;a title=\"View user profile.\" href=\"https://news.gatech.edu/user/1\"&gt;Superadmin&lt;/a&gt;&lt;/span&gt; &lt;span&gt;&lt;time datetime=\"2026-12-07T09:28:31-05:00\" title=\"Monday, December 7, 2026 - 09:28\"&gt;Mon, 12/07/2026 - 09:28&lt;/time&gt; &lt;/span&gt; &lt;div&gt;&lt;p&gt;Georgia Tech and University of Georgia began collaborating in 2022 in Camden County. The initial project, funded by the &lt;a href=\"https://www.nfwf.org/\"&gt;National Fish and Wildlife Foundation&lt;/a&gt;, examined marsh conditions, sediment movement, shoreline erosion, and water circulation. Now, with more funding, the researchers are expanding the project’s footprint. Georgia Tech’s strength in marsh ecology and ecosystem science combines with UGA’s strengths in coastal processes and computer modeling to move from understanding the challenges to designing restoration solutions.&lt;/p&gt;&lt;p&gt;&lt;a href=\"https://news.research.gatec",
+    "url": "https://news.gatech.edu/news/2026/11/20/shared-mission-georgias-coast",
+    "imageUrl": null,
+    "source": "Georgia Tech",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T14:28:31.000Z",
+    "createdAt": "2026-12-08T07:25:57.448Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161716,
+    "title": "What does it mean to be a scientist in a world with AI?",
+    "description": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+    "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T14:00:00.000Z",
+    "createdAt": "2026-12-08T07:25:54.835Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161725,
+    "title": "奥格斯堡大学伊丽莎白·安德烈：欧洲模型到了日本，为何会「水土不服」？| ACM MM 2026",
+    "description": "多模态大模型要“懂文化”、“懂情境”。 作者丨 徐晓飞 编辑丨张 驰 在德国，大家碰杯时习惯盯着对方的眼睛，在另一些国家却可能让人觉得冒犯；同样是“投入倾听”，法国人的肢体语言外放，而日本人的点头频率更快、微动作更密集；而在心理咨询室里，一位患者嘴上说着“恶心”、“讨厌”，脸上却挂着防御性的笑容。 如果把这些交织着文化规则与微妙潜台词的场景交给如今的多模态大模型，会发生什么？ 实验的结果颇具戏剧性：在一项情绪识别基准测试中，用常规方式让视觉语言模型（VLM）打分，部分模型的表现几乎等同于随机猜测。 而在心理治疗视频测试中，一旦把患者的脸部打码模糊，大模型不仅立刻把情绪判断从“平静”逆转为“痛苦”，甚至在 48 次回答中有 5 次出现幻觉：声称“虽然脸被模糊了，但她的表情看起来很担忧”。 “如今的大模型非常擅长用自然语言编造听起来极具说服力的解释。但问题是：这些解释究竟基于客观观察到的证据，还是仅仅是事后合理化的借口？” 在第 34 届 ACM 多媒体大会（ACM MM 2026）的主题演讲中，德国奥格斯堡大学计算机科学教授、多模态社会信号处理专家伊丽莎白·安德烈（Elisabeth André）剖析了多媒体研究正在经历的深层范式转移： 从单纯处理和生成多模态内容，转向“处于社会情境中的人机交互”。 AI 不仅要看清画面、听懂语音，更要理解“在和谁对话、对话如何演进，以及背后的社会文化语境”。 在演讲及随后的问答环节中，她围绕 跨文化社交信号分析、文化敏感型行为生成、多模态大模型的“实证落地”测试 ，以及 赋能人类的社交教练应用 ，拆解了让 AI 真正融入人类社交的四大核心命题。 01 为什么现有的交互系统还不够“懂人”？ ▎ 对话不是话语序列，而是一场“双人舞” 目前的对话系统大多被设计成一种“一问一答”的序列：一个人说完，另一个人响应。但在演讲者看来，这是一种极其残缺的图景。 因为，真正的对话是一种实时展开的协同活动，它建立在面部表情、肢体动作和声音传递的细微线索之上，更需要具备 预测对方下一步动作并提前协调 的能力。单纯“被动反应式”的系统，永远无法实现自然流畅的交互。 美国心理语言学家詹姆斯·彭尼贝克（James Pennebaker）曾提出一个经典的比喻： 成功的沟通就像一场双人舞 。舞者不是在各自孤立地表演，而是在实时感知、相互呼应，并将默契传递给观众。 ",
+    "url": "https://www.leiphone.com/category/industrynews/FNVInDnFnn0I9Kqs.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T05:57:00.000Z",
+    "createdAt": "2026-12-08T07:26:05.497Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161726,
+    "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+    "description": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕。本届论坛由北京市经济和信息化局、北京经济技术开发区管理委员会、中国电子工业标准化技术协会信息技术应用创新工作委员会共同主办。 本届大赛收官颁奖典礼在通明湖论坛主论坛环节重磅上演， 对外发布 2026 首届 openvela AI 硬件全球开发者大赛创新成果 ；平行分论坛 ——openvela AI 硬件开发者生态论坛同期举办，多位获奖开发者现场分享项目从创意构思、硬件调试到原型落地的完整实践路径。 五个月、700 余支队伍 一场不设命题的 AI 硬件创新 本届大赛于 6 月 8 日启动报名，历时五个月，面向全球开发者开放、不设固定命题，鼓励自由定义硬件形态，共吸引 700 余支队伍、1200 余名开发者报名 ，参赛主体覆盖高校学生、独立创客、产业研发团队。 参赛项目方向多元，覆盖可穿戴设备、智能家居陪伴终端、工业现场终端、AI 机器人、垂直领域专用硬件、底层系统软件等赛道，充分展现端侧 AI 硬件丰富的创新空间。 为降低开发者门槛，赛事期间组委会累计发放 300 余套开发板；联合 Xiaomi MIMO 开放算力资源；联动嘉立创为参赛团队提供硬件打样补贴。同时搭建开源社区、B 站、文档站等学习渠道，开设底层驱动、AI Coding 实战直播课程，依托开发者社群持续技术答疑。 经过初赛层层筛选，75 支队伍晋级决赛，决赛答辩于 11 月 7–8 日在北京小米科技园完成。评审团由高校学者、生态产业专家、小米技术专家共 12 人组成，围绕 技术难度、创新性、项目完整度、AI 能力实现、商业落地潜力、现场展示效果 六个维度综合打分，最终遴选出 50 支获奖队伍。 一等奖由 Pharos Tech 团队的《Nyabula 星喵・全能桌面 AI 伙伴》拿下； 二等奖项目为勇往直前团队《傻妞・会看会聊的桌面 AI 伙伴》、远信实习生团队《AISIA・皮肤管理云台》； 三等奖共 5 项：dairoot《随办・私人 AI 助理》、第九个下弦月《Helm One・全离线骑行导航码表》、尼特拉布《芯帆・嵌入式开发底座》、VelaGoGoGo《小家灵犀・智能陪伴助手》、叶绿体智能《植小伴・会感知、能互动的绿植养护伙伴》。 除此之外，赛事还设置硬件生态贡献奖、AI 最佳实践奖、未来之星奖（高校组 / 少年组）、手表应用创新奖",
+    "url": "https://www.leiphone.com/category/industrynews/3vPXydP6NDtirHaR.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-07T05:55:00.000Z",
+    "createdAt": "2026-12-08T07:26:05.498Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161717,
+    "title": "The Ups and Downs of Robot Sounds",
+    "description": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always start with the center square. Naomi Fitter One of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other ty",
+    "url": "https://spectrum.ieee.org/robot-sounds",
+    "imageUrl": null,
+    "source": "IEEE Spectrum Robotics",
+    "categoryId": null,
+    "publishedAt": "2026-12-05T14:00:01.000Z",
+    "createdAt": "2026-12-08T07:25:56.924Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161714,
     "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
     "description": "Anthropic公开历代Claude训练底牌",

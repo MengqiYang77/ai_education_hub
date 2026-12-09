@@ -1,5 +1,234 @@
 [
   {
+    "id": 2161727,
+    "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+    "description": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T19:20:00.000Z",
+    "createdAt": "2026-12-09T06:29:00.672Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161730,
+    "title": "Hunting for Hidden Fires in the Amazon",
+    "description": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+    "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T05:01:00.000Z",
+    "createdAt": "2026-12-09T06:29:03.508Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161728,
+    "title": "Designing deep-learning models that require less memory and power when deployed",
+    "description": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+    "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "createdAt": "2026-12-09T06:29:00.672Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161731,
+    "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+    "description": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T22:09:10.000Z",
+    "createdAt": "2026-12-09T06:29:03.508Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161732,
+    "title": "December 2026 Satellite Puzzler",
+    "description": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+    "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T22:08:54.000Z",
+    "createdAt": "2026-12-09T06:29:03.508Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161733,
+    "title": "NASA Selects First Vendors for Space Weather Constellation",
+    "description": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T21:00:31.000Z",
+    "createdAt": "2026-12-09T06:29:03.508Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161737,
+    "title": "Honoring the Legacy of Raymond Lane",
+    "description": "&lt;p&gt; &lt;img loading=\"lazy\" src=\"https://www.cmu.edu/news/sites/default/files/styles/listings_desktop_1x_/public/2026-12/UA_240411C_Lane_Dinner152.jpeg.webp?h=4142bd80&amp;itok=VDkFLEqu\" width=\"900\" height=\"508\" alt=\"Ray Lane\"&gt; &lt;/p&gt; Raymond J. Lane II, an influential Silicon Valley executive, venture capitalist and philanthropist whose leadership helped shape the technology industry and whose generosity advanced higher education and charitable causes around the world, died unexpectedly Nov. 21. He was 79.",
+    "url": "https://www.cmu.edu/news/stories/archives/2026/december/honoring-the-legacy-of-raymond-lane",
+    "imageUrl": null,
+    "source": "Carnegie Mellon",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T19:09:00.000Z",
+    "createdAt": "2026-12-09T06:29:04.119Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161734,
+    "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+    "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T18:04:11.000Z",
+    "createdAt": "2026-12-09T06:29:03.508Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161735,
+    "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+    "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T17:50:34.000Z",
+    "createdAt": "2026-12-09T06:29:03.508Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161736,
+    "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+    "description": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+    "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T17:49:50.000Z",
+    "createdAt": "2026-12-09T06:29:03.508Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161738,
+    "title": "Time to stop worrying about AI taking all the jobs",
+    "description": "New book argues it can scale intelligence and analysis but can’t decide what really matters, says key learning how to make decisions",
+    "url": "https://news.harvard.edu/gazette/story/2026/12/time-to-stop-worrying-about-ai-taking-all-the-jobs/",
+    "imageUrl": null,
+    "source": "Harvard Gazette",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T17:30:30.000Z",
+    "createdAt": "2026-12-09T06:29:04.284Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161729,
+    "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+    "description": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data center operators have up to a year to either go underground or build reinforced structures that safeguard their power and cooling infrastructure from drone attacks . According to the Russian newspaper Kommersant , the Ministry of Digital Development’s measures include “physical protection of facilities, data backup and business coordination with law enforcement” at all planned and operating data centers across the country. The new plan divides data centers into three categories: data centers that support key state functions, data centers that support critical infrastructure, and corporate data centers. Each category will have its own protection criteria. IEEE Spectrum asked the Ministry for a copy of",
+    "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+    "imageUrl": null,
+    "source": "IEEE Spectrum Robotics",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T13:00:01.000Z",
+    "createdAt": "2026-12-09T06:29:03.399Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161739,
+    "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
+    "description": "在真实世界的工作流中，无论是构建一个代码工程，还是推进一项多阶段研究，模型面对的都不是单步的问答，而是环环相扣的决策链条。没有强大的推理作为支撑，长程规划极易在连续的交互中偏离轨道；而缺乏对真实工具环境的广泛经验，精妙的推演也只能停留在纸面。 强大的推理能力决定了思考的上限，丰富的环境交互决定了行动的广度，两者的合流，才是智能体走向实用化的前提。 当智能体开始深度融入日常开发与办公，将其带入手机与个人电脑等终端设备便有了明确的现实意义。绝大多数工作的“现场”就在本地——代码仓库、未公开的商业文档与个人记录都存放在用户自己的设备中。让智能体直接运行在端侧，不仅能就近读取上下文、直接调用本地工具并随时响应，也能确保个人隐私与核心数据全程留在设备之内，让个人终端真正从被动响应点击的工具，演变为能够理解意图并自主执行任务的智能载体。 12月4日，面壁智能正式发布并开源 新一代原生端侧智能体基座——MiniCPM5-15B-A2.5B，兼具“高阶推理”与“可靠的通用智能体能力”。 在综合实力上，它在权威评测 AA-Index 榜单中位列 20B 以下模型第一。 更值得一提的是，在刚刚过去的 2026 年全国中学生数学奥林匹克竞赛（CMO 2026）决赛中，MiniCPM5-15B-A2.5B 与人类选手一起参与测试， 以 123 分（满分 126 分）的成绩获得官方金牌认定 ；在 2026 年国际数学奥林匹克竞赛（IMO 2026）自测中取得 32 分， 成为首个达到 IMO 金牌水准的端侧模型。 在具备出色推理能力的同时，MiniCPM5-15B-A2.5B 还拥有通用的工作与代码智能体能力，能够无缝兼容主流 Agent 框架， 作为高效、可靠的智能体基座在端侧设备上流畅无损运行。 原生端侧智能体基座：高阶推理、高智能密度与高效运行 对于一个端侧智能体基座而言，底层的推理深度与上层的 Agent 执行能力密不可分：更强的逻辑推演与自我纠错能力，能够直接支撑模型在 Agent 任务中做出更稳定的长程规划。 数学竞赛证明题步骤长、逻辑严密，是评估模型复杂推理能力的重要参考。在刚刚落幕的 2026 年全国中学生数学奥林匹克竞赛（CMO 2026）决赛中，MiniCPM5-15B-A2.5B 正式参赛，以 123 分（满分 126 分）、全部 6 道大题拿下 5 题满分的成绩， 依",
+    "url": "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T06:29:00.000Z",
+    "createdAt": "2026-12-09T06:29:10.787Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Policy & Society",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161718,
     "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
     "description": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",

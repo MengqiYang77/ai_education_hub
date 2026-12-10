@@ -1,5 +1,95 @@
 [
   {
+    "id": 2161745,
+    "title": "A Wet Turnaround for the Four Corners",
+    "description": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+    "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-10T05:01:00.000Z",
+    "createdAt": "2026-12-10T10:11:22.016Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161740,
+    "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+    "description": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+    "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-10T05:00:00.000Z",
+    "createdAt": "2026-12-10T10:11:20.324Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161744,
+    "title": "A love letter to learning",
+    "description": "First-year MIT student Scarlet Gitelson says the Institute’s free and open course materials played a big role in bringing her to campus.",
+    "url": "https://news.mit.edu/2026/love-letter-learning-scarlet-gitelson-1209",
+    "imageUrl": null,
+    "source": "MIT Education",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T21:35:00.000Z",
+    "createdAt": "2026-12-10T10:11:20.369Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161746,
+    "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+    "description": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+    "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T20:41:16.000Z",
+    "createdAt": "2026-12-10T10:11:22.016Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161747,
+    "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+    "description": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T19:47:42.000Z",
+    "createdAt": "2026-12-10T10:11:22.016Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161727,
     "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
     "description": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
@@ -12,6 +102,129 @@
     "language": "en",
     "region": "Global",
     "topic": "Chips & Compute",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161748,
+    "title": "A Colorful View from the International Space Station",
+    "description": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed [&#8230;]",
+    "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T18:50:48.000Z",
+    "createdAt": "2026-12-10T10:11:22.016Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161741,
+    "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+    "description": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+    "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T16:25:00.000Z",
+    "createdAt": "2026-12-10T10:11:20.325Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161742,
+    "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+    "description": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+    "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T11:30:00.000Z",
+    "createdAt": "2026-12-10T10:11:20.325Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161743,
+    "title": "A better way to identify unknown molecules",
+    "description": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+    "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T10:00:00.000Z",
+    "createdAt": "2026-12-10T10:11:20.325Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Bioengineering",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161750,
+    "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+    "description": "全球大模型代码能力强弱分化明显",
+    "url": "https://www.qbitai.com/2026/12/516148.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T09:03:07.000Z",
+    "createdAt": "2026-12-10T10:11:25.628Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161751,
+    "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+    "description": "代码能力专项TOP10 国模仅剩MiniMax M4",
+    "url": "https://www.qbitai.com/2026/12/516144.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T08:49:09.000Z",
+    "createdAt": "2026-12-10T10:11:25.628Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161752,
+    "title": "Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药",
+    "description": "960 名研究者参与实验，项目启动量增加 14%，论文交付却没有显著变化。 作者丨郑佳美 编辑丨岑 峰 在高考文科/社会科学热度下降的大环境下，辩护的标准话术是这样的： 不是文科/社科无用，是教育陈旧、脱离产业、泛泛而谈。升级课程、拥抱技术、对接真实问题，文科/社科就能翻身。 刚刚，Anthropic 发布了一项关于 Coding Agent 如何改变社会科学研究的随机对照实验，洽洽证明了这套话术的极限。 研究团队向 400 名定量社会科学研究者开放 Claude Code，另有 560 人作为对照组，持续跟踪六个月。 结果相当有反差：获得 AI 工具的研究者，启动实证研究项目的数量增加了 14%，论文提交和公开发布数量却没有显著增长，研究质量评分也没有明显变化。 这些人不是“课程陈旧”的受害者。他们是主动拥抱技术的活跃研究者，用的是最前沿的编码智能体。结果表明： 工具被用在了数据清洗和分析上，而真正的瓶颈，AI帮不上忙 。 这下，文科无用论又有了新素材。因为这把刀不是“文科黑”递的，而是Anthropic，一家技术乐观主义公司，“赋能”叙事的推动者。连 Coding Agent 也用上了，研究产出还是没有同步增长。难道连 AI 也救不了文科？ 当然，实验对象是定量社会科学研究者，社会科学与文学、历史、哲学等人文学科并不完全相同，不能拿这项结果替整个文科下结论。 但实验暴露出的技术问题很有意思： AI 已经能够接手大量研究执行任务，为什么整套科研流程依然没有明显提速？ 01 Coding Agent 的能力边界， 藏在执行闭环里 要理解这项实验，需要先看 Coding Agent 与普通 LLM 的技术差异。 传统聊天模型主要围绕输入和输出展开，用户提出任务，模型生成代码或解释，后续执行和结果检查仍然需要人工完成。Coding Agent 则在模型外部增加了一套 Agent Harness，将模型、工具调用、执行环境和项目文件连接起来，让模型能够在真实工作环境中持续行动。雷峰网 这里有几个相互配合的部分：模型负责理解目标和选择行动，工具层提供文件读取、终端命令、代码执行等操作能力，工作目录保存项目文件和中间产物，执行环境则返回运行结果、错误信息和程序输出。 模型读取当前状态后决定下一步，执行结果重新进入上下文，推动后续操作。整个过程形成一个持续的观察、行动和反馈循环",
+    "url": "https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-09T06:31:00.000Z",
+    "createdAt": "2026-12-10T10:11:28.740Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Education & Future Skills",
     "contentFormats": [
       "Xiaohongshu Explainer",
       "Short Video",
@@ -183,6 +396,24 @@
     "categoryId": null,
     "publishedAt": "2026-12-08T17:30:30.000Z",
     "createdAt": "2026-12-09T06:29:04.284Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161749,
+    "title": "How Carnegie Mellon Scholars Use Computing to Study Literature and History",
+    "description": "&lt;p&gt; &lt;img loading=\"lazy\" src=\"https://www.cmu.edu/news/sites/default/files/styles/listings_desktop_1x_/public/2026-12/261105D_Computational_Humanities-LP-8255.jpg.webp?h=fa1c963e&amp;itok=7zSDM1Qw\" width=\"900\" height=\"508\" alt=\"Computational Humanities researchers\"&gt; &lt;/p&gt; What can machine learning reveal about the writing style of Charles Dickens? This is one of the questions driving the work of three new Carnegie Mellon University faculty members in the Dietrich College of Humanities and Social Sciences whose research brings computational methods to the study of literature, culture and history.",
+    "url": "https://www.cmu.edu/news/stories/archives/2026/december/how-carnegie-mellon-scholars-use-computing-to-study-literature-and-history",
+    "imageUrl": null,
+    "source": "Carnegie Mellon",
+    "categoryId": null,
+    "publishedAt": "2026-12-08T14:34:00.000Z",
+    "createdAt": "2026-12-10T10:11:23.227Z",
     "language": "en",
     "region": "Global",
     "topic": "Education & Future Skills",

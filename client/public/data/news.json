@@ -1,5 +1,147 @@
 [
   {
+    "id": 2161759,
+    "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
+    "description": "当通用大模型的参数竞赛还在以\"万亿\"为单位刷新纪录时，一个只有27B参数的税务垂类模型，在CTA五科同题评测中拿到了综合第一。 具体来看，百望股份TAX Mind以647.25分、92.46%的得分率，领先Qwen4-Max、MiniMax-M4、DeepSeek-v4.1与GLM-5.4四款通用大模型，再次把\"参数规模≠专业能力\"这一命题摆到了台面上。 一场\"以小博大\"的同题评测 本次评测采用CTA五科（税法一、税法二、涉税服务相关法律、财务与会计、涉税服务实务）模拟试卷同题测试，五科总分700分。 结果显示，百望TAX Mind以647.25分位列第一，领先第二名Qwen4-Max（638.25分）9分；MiniMax-M4、DeepSeek-v4.1、GLM-5.4分别以635.66分、632.5分、631.98分排在第三至第五位。五款模型总得分率均超过90%，但排名的分野并不来自\"会不会\"，而来自\"精不精\"。 参数规模的对比极具戏剧性：百望TAX Mind基于27B底座进行税务垂类专业训练，而四款参评通用大模型的总参数规模在552B至2.74万亿之间——最大的模型参数量约为百望底座的100倍，综合得分率却全部落后。 在算力成本高企、推理开销成为落地瓶颈的当下，这一结果为\"小底座+深垂类训练\"的技术路线提供了又一个实证样本。 细拆题型后，结论相当清晰：在单选、多选等客观题上，五款模型表现接近，部分通用模型的单选得分率甚至高达99%以上；真正拉开差距的，是需要独立分析案例、组织完整作答的主观大题。 按Bloom认知层级划分，通用大模型在计算应用类题目上的得分率为90.7%—95.9%，与记忆识记类表现接近；但进入综合应用类题目（实务主观大题）后，四款通用模型得分率骤降至62%—75%。百望TAX Mind在这一层级拿到了90.17%的得分率，领先第二名MiniMax-M4（74.27%）约16个百分点。更值得注意的是，四款通用大模型均出现了至少1道实务大题整题零分的情况，而百望没有。 换句话说，通用大模型已经\"记住\"了税法，也能完成标准化的税额计算，但在多政策衔接、多步骤判断、案例综合分析这类最接近真实税务工作的任务上，垂类训练带来的优势才真正显现。涉税服务实务一科，百望取得89.5%的得分率，而四款通用模型均在77%—83%区间，这一科直接决定了综合排名的走向",
+    "url": "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-11T08:56:00.000Z",
+    "createdAt": "2026-12-11T11:25:13.137Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161760,
+    "title": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭",
+    "description": "2026 年秋天，AI 教育硬件的高速增长踩下了一脚急刹，根据洛图科技统计，第三季度学习平板全渠道销量同比下滑 30.8%。连“暑假 + 开学季”的传统旺季，也没能托住这条下滑的曲线。 孩子们的提问场景，正快速流向豆包爱学、小猿 AI 这类可以对话追问的免费应用。无论是几千块的专用硬件，还是手机里的免费 App，本质都只是更聪明的“答案机”。这些“工具派”产品擅长输出标准答案与解题思路，却很难判断学生是否真正听懂，更触碰不到学习动力这类深层问题。 前大厂 AI 商业化负责人李牧青认为，要打破这一僵局，就要将 AI 从“学生手里的外挂”，变成“长在真实教育里的 AI”。这就是他所说的三元课堂派。它跳出学生 + AI、老师 + AI 的二元模式，让 AI 成为嵌入课堂的协作角色。 随堂练习时，它不只判对错，还能捕捉学生演算的停顿时长、涂改的答题轨迹，把看不见的思考过程沉淀成实时“认知画像”同步给老师。它不替代人，而是把老师从重复性的工作中解放出来，让他们能把更多的精力放回学生的思维引导和个性化沟通上。而支撑这套模式落地的，是一家名叫启鸣达人的教育 AI 科技公司。 百模大战三年，AI 教育仍未走出工具时代 1993 年的冬天，俞敏洪在北京中关村拎着糨糊桶贴招生广告。30 年间，中国家庭的教育支出持续走高，家长对分数的焦虑从未变过，变的只是掏钱的对象，和用来抚平焦虑的技术。 过去 10 年，从拍照搜题秒出解析，到语音系统给口语打分，再到知识图谱归类错题，AI 在教育行业始终扮演“提效工具”的角色。受技术限制，这个阶段的AI只能做规则匹配，解决“这道题怎么做”，无法回答“我哪一步想错了”，它是课后的外挂，效果全押在孩子的自律上。 2022 年 ChatGPT 横空出世，大模型强大的拆解推理能力，让行业看到一对一辅导的可能。2023 年百模大战打进教育圈，学习机从“网课播放器”升级为可追问、能点拨的“AI 家教”，截至 2025 年 6 月，国内备案的教育类大模型及应用达 39 项，在所有垂直场景中数量第一。 但剥开“个性化提分”的包装，AI 仍困在课后场景，仍是学生与 AI 的二元交互，功能仍是答题、批改、推题。 认知层面的局限最先暴露。AI 判得了对错，却分辨不出错题背后是概念没吃透，还是单纯计算粗心。2026 年“3・15”前后，多家媒体集中报道 AI 学习机乱象：有家",
+    "url": "https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-11T05:28:00.000Z",
+    "createdAt": "2026-12-11T11:25:13.137Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161754,
+    "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+    "description": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficiency, and real-world impact. Explore seven Microsoft papers selected for oral presentation. The post Research Shaping the Future of AI: Microsoft at NeurIPS 2026 appeared first on Microsoft Research .",
+    "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "imageUrl": null,
+    "source": "Microsoft Research",
+    "categoryId": null,
+    "publishedAt": "2026-12-11T02:00:19.000Z",
+    "createdAt": "2026-12-11T11:24:56.931Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161755,
+    "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+    "description": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will [&#8230;]",
+    "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-10T16:30:00.000Z",
+    "createdAt": "2026-12-11T11:24:57.235Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161756,
+    "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+    "description": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029.&#160; The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center [&#8230;]",
+    "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-10T14:40:16.000Z",
+    "createdAt": "2026-12-11T11:24:57.235Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Advanced Manufacturing",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161753,
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "imageUrl": null,
+    "source": "Google DeepMind",
+    "categoryId": null,
+    "publishedAt": "2026-12-10T13:59:25.000Z",
+    "createdAt": "2026-12-11T11:24:56.613Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Bioengineering",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161757,
+    "title": "Three Georgia Tech Inventors Elected NAI Fellows",
+    "description": "&lt;span&gt;Three Georgia Tech Inventors Elected NAI Fellows &lt;/span&gt; &lt;span&gt;&lt;a title=\"View user profile.\" href=\"https://news.gatech.edu/user/1\"&gt;Superadmin&lt;/a&gt;&lt;/span&gt; &lt;span&gt;&lt;time datetime=\"2026-12-10T06:58:32-05:00\" title=\"Thursday, December 10, 2026 - 06:58\"&gt;Thu, 12/10/2026 - 06:58&lt;/time&gt; &lt;/span&gt; &lt;div&gt;&lt;div&gt;&lt;p&gt;From battery materials and computing patents to surgical safety, Meilin Liu, Vijay Madisetti, and James Rains have taken ideas from prototype to practice. &lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;Georgia Tech faculty members Meilin Liu, Vijay Madisetti, and James Rains have been elected to the National Academy of Inventors’ 2026 Fellows class. The academy’s highest distinction recognizes academic inventors whose work has improved the quality of life, contributed to economic development, or benefited society. &lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;Their work shows what can happen when an invention moves beyo",
+    "url": "https://news.gatech.edu/news/2026/12/10/three-georgia-tech-inventors-elected-nai-fellows",
+    "imageUrl": null,
+    "source": "Georgia Tech",
+    "categoryId": null,
+    "publishedAt": "2026-12-10T11:58:32.000Z",
+    "createdAt": "2026-12-11T11:24:58.970Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Advanced Manufacturing",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161758,
+    "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+    "description": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+    "url": "https://www.qbitai.com/2026/12/516318.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-10T06:13:21.000Z",
+    "createdAt": "2026-12-11T11:25:02.405Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161745,
     "title": "A Wet Turnaround for the Four Corners",
     "description": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",

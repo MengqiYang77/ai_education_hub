@@ -1,5 +1,42 @@
 [
   {
+    "id": 2161763,
+    "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+    "description": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加州大学伯克利分校、伽利略等高校及具身企业。 开幕式上，香港中文大学副校长金国庆，香港特别行政区政府创新科技及工业局局长孙东教授，蚂蚁集团董事长井贤栋出席并发表致辞，ATEC2026大赛主席、香港中文大学机械与自动化工程学卓敏教授刘云辉宣布决赛开幕。 （图：ATEC2026开幕仪式） 蚂蚁集团CEO韩歆毅，香港中文大学机械与自动化工程学系系主任、卓敏教授、新加坡工程院院士、IEEE 会士陈本美，北京大学博雅特聘教授、智能学院院长陈宝权，复旦大学人工智能创新与产业研究院院长、浩清特聘教授漆远，上海交通大学教授、人工智能学院执行院长王延峰，蚂蚁集团副总裁、CTO何征宇，日本千叶工业大学教授、ICRA 2024 大会主席王志东，北京大学博雅特聘教授、前沿计算研究中心副主任王亦洲，浙江大学求是特聘教授、教育部长江学者吴健，上海交通大学教授、人工智能学院副院长卢策吾等嘉宾等出席了开幕仪式。 赛前不预录、赛中不干预，机器人接受真实世界考验 仿真环境中的机器人已经展现出很强的能力，但真实世界里的光照变化、地形起伏和物体位置偏移，都可能让算法失效。如何跨越仿真与现实之间的鸿沟，成为具身智能发展的关键课题。 ATEC2026以“行走、操作、改变环境”作为检验具身智能真实世界适应力的核心指标，将机器人全自主运行和超长时序连续任务链列为重要考核点，这两项能力也被认为是机器人服务真实世界的重要能力。 据介绍，ATEC2026决赛将赛场设在开放的自然山地，在环形多任务赛阶段，各赛队仅有5分钟准备时间，随后必须在60分钟内连续完成越野行进、垃圾识别、抓取、分类投放等任务，最终还将迎来多机器人同场竞技的灭火挑战。 （图：ATEC2026比赛现场机器狗自主完成爬坡和避障任务） 与实验室的反复预演、环境可控不同，ATEC2026决",
+    "url": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-12T06:02:00.000Z",
+    "createdAt": "2026-12-12T11:43:36.523Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161761,
+    "title": "Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce",
+    "description": "Under the partnership, Lam Research Corp. will commit $25M+ over five years to boost chip-making research, AI fab tools, and engineering training at Berkeley. The post Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce appeared first on Berkeley News .",
+    "url": "https://news.berkeley.edu/2026/12/11/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce/",
+    "imageUrl": null,
+    "source": "Berkeley News",
+    "categoryId": null,
+    "publishedAt": "2026-12-11T19:28:39.000Z",
+    "createdAt": "2026-12-12T11:43:29.009Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161759,
     "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
     "description": "当通用大模型的参数竞赛还在以\"万亿\"为单位刷新纪录时，一个只有27B参数的税务垂类模型，在CTA五科同题评测中拿到了综合第一。 具体来看，百望股份TAX Mind以647.25分、92.46%的得分率，领先Qwen4-Max、MiniMax-M4、DeepSeek-v4.1与GLM-5.4四款通用大模型，再次把\"参数规模≠专业能力\"这一命题摆到了台面上。 一场\"以小博大\"的同题评测 本次评测采用CTA五科（税法一、税法二、涉税服务相关法律、财务与会计、涉税服务实务）模拟试卷同题测试，五科总分700分。 结果显示，百望TAX Mind以647.25分位列第一，领先第二名Qwen4-Max（638.25分）9分；MiniMax-M4、DeepSeek-v4.1、GLM-5.4分别以635.66分、632.5分、631.98分排在第三至第五位。五款模型总得分率均超过90%，但排名的分野并不来自\"会不会\"，而来自\"精不精\"。 参数规模的对比极具戏剧性：百望TAX Mind基于27B底座进行税务垂类专业训练，而四款参评通用大模型的总参数规模在552B至2.74万亿之间——最大的模型参数量约为百望底座的100倍，综合得分率却全部落后。 在算力成本高企、推理开销成为落地瓶颈的当下，这一结果为\"小底座+深垂类训练\"的技术路线提供了又一个实证样本。 细拆题型后，结论相当清晰：在单选、多选等客观题上，五款模型表现接近，部分通用模型的单选得分率甚至高达99%以上；真正拉开差距的，是需要独立分析案例、组织完整作答的主观大题。 按Bloom认知层级划分，通用大模型在计算应用类题目上的得分率为90.7%—95.9%，与记忆识记类表现接近；但进入综合应用类题目（实务主观大题）后，四款通用模型得分率骤降至62%—75%。百望TAX Mind在这一层级拿到了90.17%的得分率，领先第二名MiniMax-M4（74.27%）约16个百分点。更值得注意的是，四款通用大模型均出现了至少1道实务大题整题零分的情况，而百望没有。 换句话说，通用大模型已经\"记住\"了税法，也能完成标准化的税额计算，但在多政策衔接、多步骤判断、案例综合分析这类最接近真实税务工作的任务上，垂类训练带来的优势才真正显现。涉税服务实务一科，百望取得89.5%的得分率，而四款通用模型均在77%—83%区间，这一科直接决定了综合排名的走向",
@@ -47,6 +84,23 @@
     "language": "en",
     "region": "Global",
     "topic": "Education & Future Skills",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161762,
+    "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+    "description": "通用智能正在从屏幕走向物理世界",
+    "url": "https://www.qbitai.com/2026/12/516452.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-11T01:35:42.000Z",
+    "createdAt": "2026-12-12T11:43:33.396Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
     "contentFormats": [
       "WeChat Deep Dive"
     ]

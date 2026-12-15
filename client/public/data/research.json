@@ -4185,6 +4185,36 @@
     "createdAt": "2026-12-12T11:45:11.415Z"
   },
   {
+    "id": 843442,
+    "title": "Comparing Teacher Digital Literacy Frameworks in the Generative AI Era: Implications for Higher Education Teachers",
+    "abstract": null,
+    "authors": "[\"Wen-Shuang Ge\",\"Xiao-Han Zhang\",\"Xiao-Yu Huang\"]",
+    "url": "https://doi.org/10.1007/s44366-026-0103-1",
+    "pdfUrl": "",
+    "source": "Frontiers of Digital Education",
+    "sourceId": "410015b60dd4366ed3da7bbfa5acb9625407207f",
+    "categoryId": null,
+    "topic": "AI Education",
+    "publishedAt": "2026-12-01",
+    "fetchedAt": "2026-12-15T15:56:41.752Z",
+    "createdAt": "2026-12-15T15:56:41.752Z"
+  },
+  {
+    "id": 843443,
+    "title": "Resilience, Artificial Intelligence, and Language: An Educational Perspective on Hybrid Threats",
+    "abstract": null,
+    "authors": "[\"Gabriela Mihăilă Lică\"]",
+    "url": "https://doi.org/10.2478/raft-2026-0047",
+    "pdfUrl": "",
+    "source": "Semantic Scholar",
+    "sourceId": "1251dc45d3e62058e92e5ee7a4f6604cdda05184",
+    "categoryId": null,
+    "topic": "AI Education",
+    "publishedAt": "2026-12-01",
+    "fetchedAt": "2026-12-15T15:57:39.359Z",
+    "createdAt": "2026-12-15T15:57:39.359Z"
+  },
+  {
     "id": 842937,
     "title": "Process Before Prompting: A Pedagogical Framework for Preserving Evaluative Responsibility When Integrating Generative AI into Creative Media Education",
     "abstract": "Generative artificial intelligence (GenAI) can expand the range of candidate solutions available during design exploration, but it can also obscure whether students have engaged in the iterative design reasoning and evaluative judgement that studio teaching is intended to develop. This article examines how GenAI can be integrated into creative media education without displacing the cognitive processes through which creative expertise is cultivated. It draws on design research, automation literature, and cognitive load theory, alongside illustrative teaching cases spanning undergraduate and postgraduate animation, visual effects, and game design curricula at Auckland University of Technology and The Hong Kong Polytechnic University. We argue that the educational value of GenAI depends not on the sophistication of its outputs alone, but on whether students retain responsibility for evaluative judgement throughout the design process. We propose Process Before Prompting, a pedagogical framework intended to preserve this responsibility within human-led cycles of divergence, convergence, and appreciative judgement. Students establish an initial creative intention before engaging with GenAI and remain responsible for interpreting, refining, and selecting among both human- and AI-generated candidates. This framework offers practical guidance for scaffolding independent judgement and assessing evidence of iterative design reasoning within existing studio teaching practices.",

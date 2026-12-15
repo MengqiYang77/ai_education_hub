@@ -1,5 +1,269 @@
 [
   {
+    "id": 2161776,
+    "title": "Schneider Electric and Georgia Tech Collaborate to Accelerate U.S. Energy Innovation, Research, and Talent",
+    "description": "&lt;span&gt;Schneider Electric and Georgia Tech Collaborate to Accelerate U.S. Energy Innovation, Research, and Talent &lt;/span&gt; &lt;span&gt;&lt;a title=\"View user profile.\" href=\"https://news.gatech.edu/user/1\"&gt;Superadmin&lt;/a&gt;&lt;/span&gt; &lt;span&gt;&lt;time datetime=\"2026-12-15T09:28:31-05:00\" title=\"Tuesday, December 15, 2026 - 09:28\"&gt;Tue, 12/15/2026 - 09:28&lt;/time&gt; &lt;/span&gt; &lt;div&gt;&lt;ul&gt;&lt;li data-list-item-id=\"e0242a2917890e74de93ffef395e5b9c8\"&gt;Collaboration brings industry and academic perspectives to the future of energy and electrification in the U.S. &lt;/li&gt;&lt;li data-list-item-id=\"ec7a295da1fb95b1b7e27918127cca533\"&gt;Work spans research, technology demonstrations, and engagement across the university ecosystem, with a focus on talent development and AI education. &lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;ATLANTA&lt;/strong&gt;– &lt;a href=\"https://www.se.com/ww/en/\"&gt;Schneider Electric&lt;/a&gt;, a global energy technology lea",
+    "url": "https://news.gatech.edu/news/2026/12/15/schneider-electric-and-georgia-tech-collaborate-accelerate-us-energy-innovation",
+    "imageUrl": null,
+    "source": "Georgia Tech",
+    "categoryId": null,
+    "publishedAt": "2026-12-15T14:28:31.000Z",
+    "createdAt": "2026-12-15T15:56:04.576Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161779,
+    "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
+    "description": "近日，大晓机器人发布并开源开悟世界模型3.2（Kairos 3.2）。这是具身行业第一个为物理智能体原生设计的世界动作基础模型：在双脑协同架构中，它作为System 1在端侧实时闭环运行，执行System 2下发的多粒度指令，自己判断什么时候该请云端介入。 数字是这样的：20万小时第一视角（ego）视频、22.9亿条多粒度指令树预训练，真机少样本成功率从46.4%提升到75%；面对陌生技能，看一条人类示范视频就能上手，One-Shot成功率从0%升到70%；端侧单次推理100毫秒；一口气拿下控制策略、世界模型、具身视频生成领域的五项榜单SOTA，用的还是同一套通用权重。 发布首日，Kairos 3.2就与沐曦股份、华为云、海光信息、壁仞科技、阿里云等伙伴完成Day-0适配，模型开源与国产算力适配同步落地。 \"具身领域有三类模型。\"大晓机器人董事长、商汤科技联合创始人王晓刚这样定位Kairos 3.2，\"第一类是专用模型，VLA属于这一类，教什么会什么，没有zero-shot，也没有上下文学习；第二类是具身基模型，从头训练，有智能涌现、zero-shot和上下文学习；第三类是过去两个月刚冒出来的通用大模型具身能力，GPT-6 Astra、Opus 5.5是代表，不用额外数据也能探索着完成任务，但慢，token贵。\"Kairos 3.2属于第二类，并且是少数能和第三类配合好的一个。 一、\"原生\"这两个字，落在可操控性上 机器人在执行长任务时，规划器会不断调整指令：面对同一个桌面，可以下达\"收拾桌面\"的整体目标，也可以指定\"先拿起杯子\"的子任务，还可以在抓取出现偏差时改令\"往左一点\"。这就要求端侧模型不只是会做动作，还要听得懂当前指令——判断该做哪一步、操作哪个物体、动作在哪里结束。大晓把这种能力定义为可操控性，并把它作为规模化预训练的核心目标。 为此，团队把操作视频标注成彼此嵌套的时间区间，覆盖长程任务、子任务和原子动作，每段区间配上多种语言表达，攒出一棵22.9亿条指令的分层指令树。以折眼镜为例，\"折起一侧镜腿\"和\"折起两侧镜腿并收好眼镜\"从同一帧开始，前者在一侧折好时即刻结束，后者一直延续到放盒盖。靠这种多粒度监督，模型在预训练阶段就学会了按当前指令切换动作与终点。 在宇树G1真机上，整理桌面、垃圾分类、叠餐具三项长程任务被拆成子任务序列交给Kairos 3.2执行",
+    "url": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-15T09:32:00.000Z",
+    "createdAt": "2026-12-15T15:56:10.434Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161768,
+    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "description": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot. Industrial deployment requires a different kind of foundation model — one trained for the physical world, not only for the information world. Based on this conviction, the team led by Dr. Ding Wenchao, co-founder and Chief Scientist of TARSBOT, developed AWE, or AI World Engine, TARSBOT’s general-purpose foundation model for embodied AI. This transition is also becoming commercial. TARSBOT and Aptiv are collaborating to deploy embodied AI robots in real industrial environments. Under their agreement, Aptiv ex",
+    "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "imageUrl": null,
+    "source": "IEEE Spectrum Robotics",
+    "categoryId": null,
+    "publishedAt": "2026-12-15T09:00:02.000Z",
+    "createdAt": "2026-12-15T15:56:01.966Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161770,
+    "title": "NASA Invites Media to Boeing’s Starliner Launch",
+    "description": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T21:57:22.000Z",
+    "createdAt": "2026-12-15T15:56:02.008Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161773,
+    "title": "Transforming Computer Science Education for the AI Era",
+    "description": "&lt;p&gt; &lt;img loading=\"lazy\" src=\"https://www.cmu.edu/news/sites/default/files/styles/listings_desktop_1x_/public/2026-12/261209B_Coding_With_AI168.jpg.webp?h=d021030d&amp;itok=h2p4Bbyw\" width=\"900\" height=\"508\" alt=\"Assistant Teaching Professor Michael Taylor gives a lecture to Griffin School of Computer Science students.\"&gt; &lt;/p&gt; The Griffin School of Computer Science has updated its curriculum to encourage students to experiment with new and developing tools, and then learn how to use them responsibly.",
+    "url": "https://www.cmu.edu/news/stories/archives/2026/december/transforming-computer-science-education-for-the-ai-era",
+    "imageUrl": null,
+    "source": "Carnegie Mellon",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T21:00:00.000Z",
+    "createdAt": "2026-12-15T15:56:02.383Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161775,
+    "title": "AI guardrails, America at 250 and exploring inequality: UC Berkeley’s top stories of 2026",
+    "description": "A look back at 12 of the biggest stories, discoveries and campus milestones from UC Berkeley News this year. The post AI guardrails, America at 250 and exploring inequality: UC Berkeley’s top stories of 2026 appeared first on Berkeley News .",
+    "url": "https://news.berkeley.edu/2026/12/14/ai-guardrails-america-at-250-and-exploring-inequality-uc-berkeleys-top-stories-of-2026/",
+    "imageUrl": null,
+    "source": "Berkeley News",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T19:33:37.000Z",
+    "createdAt": "2026-12-15T15:56:04.062Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161771,
+    "title": "Cyclones Spinning in Opposite Directions",
+    "description": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn [&#8230;]",
+    "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T19:08:48.000Z",
+    "createdAt": "2026-12-15T15:56:02.008Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161774,
+    "title": "Claude, meet Socrates",
+    "description": "In philosophy classrooms, students seek limits on the AI age — and to defend the human",
+    "url": "https://news.harvard.edu/gazette/story/2026/12/claude-meet-socrates/",
+    "imageUrl": null,
+    "source": "Harvard Gazette",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T18:23:58.000Z",
+    "createdAt": "2026-12-15T15:56:03.822Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161764,
+    "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+    "description": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+    "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "createdAt": "2026-12-15T15:56:00.053Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161767,
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "description": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense persists appeared first on Microsoft Research .",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "imageUrl": null,
+    "source": "Microsoft Research",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T17:01:03.000Z",
+    "createdAt": "2026-12-15T15:56:01.771Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Policy & Society",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161772,
+    "title": "NASA Data to Discovery Challenge",
+    "description": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T14:44:48.000Z",
+    "createdAt": "2026-12-15T15:56:02.008Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161777,
+    "title": "What Are AI Chips, and What’s So Special About Nvidia’s?",
+    "description": "&lt;span&gt;What Are AI Chips, and What’s So Special About Nvidia’s?&lt;/span&gt; &lt;span&gt;&lt;a title=\"View user profile.\" href=\"https://news.gatech.edu/user/1\"&gt;Superadmin&lt;/a&gt;&lt;/span&gt; &lt;span&gt;&lt;time datetime=\"2026-12-14T09:28:31-05:00\" title=\"Monday, December 14, 2026 - 09:28\"&gt;Mon, 12/14/2026 - 09:28&lt;/time&gt; &lt;/span&gt; &lt;div&gt;&lt;div class=\"theconversation-article-body\"&gt;&lt;p&gt;The commotion around Nvidia CEO Jensen Huang’s ouster &lt;a href=\"https://apnews.com/article/nvidia-jensen-huang-39d4b34ffaa867b4e669893b5fd5028f\"&gt;and reinstatement&lt;/a&gt;, the central role of Nvidia &lt;a href=\"https://www.pbs.org/newshour/world/the-nvidia-scandal-is-heightening-americas-ai-rivalry-with-china-ahead-of-trumps-visit\"&gt;in the U.S.-China AI competition&lt;/a&gt;, and the U.S. economy’s &lt;a href=\"https://www.wsj.com/economy/the-ai-boom-is-transforming-the-american-economy-beyond-recognition-c7825b31\"&gt;reliance on the AI boom&lt;/a&gt; might leav",
+    "url": "https://news.gatech.edu/news/2026/11/24/what-are-ai-chips-and-whats-so-special-about-nvidias",
+    "imageUrl": null,
+    "source": "Georgia Tech",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T14:28:31.000Z",
+    "createdAt": "2026-12-15T15:56:04.576Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161765,
+    "title": "BAIR at CDC 2026",
+    "description": "&lt;p style=\"text-align:center;\"&gt;&lt;img class=\"conf-card\" src=\"https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png\" alt=\"CDC 2026 — 65th IEEE Conference on Decision and Control\" width=\"100%\" /&gt;&lt;/p&gt; &lt;p&gt;The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program.&lt;/p&gt; &lt;!--more--&gt; &lt;style&gt; .cdc { font-size: 0.95rem; text-align: left; } .cdc [hidden] { display: none !important; } .cdc p, .cdc ul, .cdc li { text-align: left; } .cdc a { word-break: break-word; } .cdc-sans, .cdc-meta, .cdc-stat, .cdc-nav, .cdc-tools, .cdc",
+    "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T09:00:00.000Z",
+    "createdAt": "2026-12-15T15:56:01.140Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161778,
+    "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+    "description": "Infra要从GPU Maxxing转向Token Maxxing",
+    "url": "https://www.qbitai.com/2026/12/517135.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-14T07:10:12.000Z",
+    "createdAt": "2026-12-15T15:56:06.391Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161766,
+    "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+    "description": "&lt;!-- twitter --&gt; &lt;meta name=\"twitter:title\" content=\"Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators\" /&gt; &lt;meta name=\"twitter:card\" content=\"summary_large_image\" /&gt; &lt;meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/fdfo/card.jpg\" /&gt; &lt;meta name=\"keywords\" content=\"reinforcement learning, flow matching, diffusion models, image generation, post-training, human preferences\" /&gt; &lt;meta name=\"description\" content=\"FDFO is an online RL algorithm for post-training flow-based image generators. It samples paired trajectories and pulls the flow velocity toward the more favorable image.\" /&gt; &lt;meta name=\"author\" content=\"David McAllister, Miika Aittala, Tero Karras, Janne Hellsten, Angjoo Kanazawa, Timo Aila, Samuli Laine\" /&gt; &lt;style&gt; /* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo",
+    "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-12-13T09:00:00.000Z",
+    "createdAt": "2026-12-15T15:56:01.141Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161763,
     "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
     "description": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加州大学伯克利分校、伽利略等高校及具身企业。 开幕式上，香港中文大学副校长金国庆，香港特别行政区政府创新科技及工业局局长孙东教授，蚂蚁集团董事长井贤栋出席并发表致辞，ATEC2026大赛主席、香港中文大学机械与自动化工程学卓敏教授刘云辉宣布决赛开幕。 （图：ATEC2026开幕仪式） 蚂蚁集团CEO韩歆毅，香港中文大学机械与自动化工程学系系主任、卓敏教授、新加坡工程院院士、IEEE 会士陈本美，北京大学博雅特聘教授、智能学院院长陈宝权，复旦大学人工智能创新与产业研究院院长、浩清特聘教授漆远，上海交通大学教授、人工智能学院执行院长王延峰，蚂蚁集团副总裁、CTO何征宇，日本千叶工业大学教授、ICRA 2024 大会主席王志东，北京大学博雅特聘教授、前沿计算研究中心副主任王亦洲，浙江大学求是特聘教授、教育部长江学者吴健，上海交通大学教授、人工智能学院副院长卢策吾等嘉宾等出席了开幕仪式。 赛前不预录、赛中不干预，机器人接受真实世界考验 仿真环境中的机器人已经展现出很强的能力，但真实世界里的光照变化、地形起伏和物体位置偏移，都可能让算法失效。如何跨越仿真与现实之间的鸿沟，成为具身智能发展的关键课题。 ATEC2026以“行走、操作、改变环境”作为检验具身智能真实世界适应力的核心指标，将机器人全自主运行和超长时序连续任务链列为重要考核点，这两项能力也被认为是机器人服务真实世界的重要能力。 据介绍，ATEC2026决赛将赛场设在开放的自然山地，在环形多任务赛阶段，各赛队仅有5分钟准备时间，随后必须在60分钟内连续完成越野行进、垃圾识别、抓取、分类投放等任务，最终还将迎来多机器人同场竞技的灭火挑战。 （图：ATEC2026比赛现场机器狗自主完成爬坡和避障任务） 与实验室的反复预演、环境可控不同，ATEC2026决",
@@ -33,6 +297,24 @@
     "topic": "Chips & Compute",
     "contentFormats": [
       "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161769,
+    "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+    "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! We took Kangaroo again off the lab floor and onto pavement, grass, dirt and sand in Barcelona, walking, jumping down and jogging with the team, with no mats or staged surfaces. The point for us isn’t the stunt but the platform: hardware robust enough to take outside controlled conditions, plus our open-source pal_mjlab pipeline, which anyone can use to train and test their own behaviours for Kangaroo, so research teams can go from simulation to real applications. [ PAL Robotics ] Thanks, Luca! Introducing Serve Robotics’ shared-space foundation model, navigating the final frontier of autonomy—complex human environments. Roads are a tough challenge for auton",
+    "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+    "imageUrl": null,
+    "source": "IEEE Spectrum Robotics",
+    "categoryId": null,
+    "publishedAt": "2026-12-11T17:30:02.000Z",
+    "createdAt": "2026-12-15T15:56:01.966Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
       "WeChat Deep Dive"
     ]
   },

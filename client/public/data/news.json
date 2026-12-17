@@ -1,5 +1,149 @@
 [
   {
+    "id": 2161787,
+    "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+    "description": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
+    "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-16T23:03:19.000Z",
+    "createdAt": "2026-12-17T02:04:17.201Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161793,
+    "title": "Redemption a Decade in the Making",
+    "description": "&lt;span&gt;Redemption a Decade in the Making &lt;/span&gt; &lt;span&gt;&lt;a title=\"View user profile.\" href=\"https://news.gatech.edu/user/1\"&gt;Superadmin&lt;/a&gt;&lt;/span&gt; &lt;span&gt;&lt;time datetime=\"2026-12-16T16:38:06-05:00\" title=\"Wednesday, December 16, 2026 - 16:38\"&gt;Wed, 12/16/2026 - 16:38&lt;/time&gt; &lt;/span&gt; &lt;div&gt;&lt;div&gt;&lt;p&gt;Redemption. &lt;br&gt; &lt;br&gt;That’s the word that comes to mind for William Garrow as he prepares to walk across the stage at Commencement, completing a journey that began in 2016. He earned a bachelor’s degree in computer information systems from Florida Tech in 2015 before entering Georgia Tech’s Online Master of Science in Computer Science program the following year. &lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;As he began taking courses, Garrow, a straight-A undergraduate, noticed that “there was hard and then there was Georgia Tech hard.” Balancing life, work, and school was a difficult adjustment, peaking in the summe",
+    "url": "https://news.gatech.edu/news/2026/12/16/redemption-decade-making",
+    "imageUrl": null,
+    "source": "Georgia Tech",
+    "categoryId": null,
+    "publishedAt": "2026-12-16T21:38:06.000Z",
+    "createdAt": "2026-12-17T02:04:18.048Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161792,
+    "title": "Will your favorite band someday be AI?",
+    "description": "Industry, tech professionals, scholars, policymakers wrestle with how powerful technology is affecting business, creation of music",
+    "url": "https://news.harvard.edu/gazette/story/2026/12/will-your-favorite-band-someday-be-ai/",
+    "imageUrl": null,
+    "source": "Harvard Gazette",
+    "categoryId": null,
+    "publishedAt": "2026-12-16T21:29:49.000Z",
+    "createdAt": "2026-12-17T02:04:17.560Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Policy & Society",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161788,
+    "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+    "description": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
+    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-16T18:53:01.000Z",
+    "createdAt": "2026-12-17T02:04:17.201Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161789,
+    "title": "OSIRIS-APEX Sees Earth from a Distance",
+    "description": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view [&#8230;]",
+    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-16T16:45:01.000Z",
+    "createdAt": "2026-12-17T02:04:17.201Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161790,
+    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+    "description": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
+    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-16T16:00:54.000Z",
+    "createdAt": "2026-12-17T02:04:17.201Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161786,
+    "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+    "description": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids could perform, enabling deployments in disaster zones, warehouses, or as household help. Developed by a team of researchers from the University of Hong Kong and the Chinese embodied AI company Kinetix , the SMASH humanoid system is one of many robots to have tried their hand at the world’s most popular indoor sport. But while the earlier robotic ping-pong champions required complex and expensive external motion capture systems to track the ping-pong ball, the robot itself, and the opponent, SMASH is ready to play anywhere and anytime, relying purely on the robot’s onboard cameras. “This is the first work that has achieved that,” Junli Ren, a Ph.D. student at the University of Hong Kong’s Mu",
+    "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+    "imageUrl": null,
+    "source": "IEEE Spectrum Robotics",
+    "categoryId": null,
+    "publishedAt": "2026-12-16T15:00:02.000Z",
+    "createdAt": "2026-12-17T02:04:17.049Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161791,
+    "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+    "description": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping [&#8230;]",
+    "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-16T13:16:11.000Z",
+    "createdAt": "2026-12-17T02:04:17.201Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161780,
     "title": "Aqua Satellite Eyes Punjab Fires",
     "description": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
@@ -31,6 +175,23 @@
     "topic": "AI Models & Agents",
     "contentFormats": [
       "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161794,
+    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+    "description": "“每瓦吞吐量就是收入。”",
+    "url": "https://www.qbitai.com/2026/12/517511.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-16T01:18:27.000Z",
+    "createdAt": "2026-12-17T02:04:19.872Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Chips & Compute",
+    "contentFormats": [
       "WeChat Deep Dive"
     ]
   },

@@ -1,5 +1,181 @@
 [
   {
+    "id": 2161797,
+    "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+    "description": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T23:11:51.000Z",
+    "createdAt": "2026-12-18T01:15:17.761Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161798,
+    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+    "description": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T22:05:52.000Z",
+    "createdAt": "2026-12-18T01:15:17.761Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161795,
+    "title": "To adapt an AI model to a small device, keep its training notes concise",
+    "description": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+    "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T21:00:00.000Z",
+    "createdAt": "2026-12-18T01:15:15.841Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161801,
+    "title": "A First in Math and Computing",
+    "description": "&lt;span&gt;A First in Math and Computing&lt;/span&gt; &lt;span&gt;&lt;a title=\"View user profile.\" href=\"https://news.gatech.edu/user/1\"&gt;Superadmin&lt;/a&gt;&lt;/span&gt; &lt;span&gt;&lt;time datetime=\"2026-12-17T15:28:31-05:00\" title=\"Thursday, December 17, 2026 - 15:28\"&gt;Thu, 12/17/2026 - 15:28&lt;/time&gt; &lt;/span&gt; &lt;div&gt;&lt;div&gt;&lt;p&gt;Neil Samant will forever be the answer to a Georgia Tech history trivia question: Who was the first student to graduate with a mathematics and computing degree? &lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;The degree launched this fall, but this weekend Samant will officially become the program's first graduate. The Edison, New Jersey, native was previously a math major with a computer science minor, so when the new degree was announced, he felt it was a switch worth making. &lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;p&gt;Because of the overlap with courses he had already completed, Samant could change his major and stay on course to gradu",
+    "url": "https://news.gatech.edu/news/2026/12/17/first-math-and-computing",
+    "imageUrl": null,
+    "source": "Georgia Tech",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T20:28:31.000Z",
+    "createdAt": "2026-12-18T01:15:23.560Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161796,
+    "title": "A day in the life of MBA student Deanna Gutierrez",
+    "description": "Her time as an 8th-grade history teacher inspired her to pursue an MBA so she can work to expand access to education and health care.",
+    "url": "https://news.mit.edu/2026/day-life-mba-student-deanna-gutierrez-1217",
+    "imageUrl": null,
+    "source": "MIT Education",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T20:25:00.000Z",
+    "createdAt": "2026-12-18T01:15:15.927Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161799,
+    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+    "description": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. [&#8230;]",
+    "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T16:52:46.000Z",
+    "createdAt": "2026-12-18T01:15:17.761Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161802,
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "description": "跨本体跨任务零样本泛化",
+    "url": "https://www.qbitai.com/2026/12/517829.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T11:50:19.000Z",
+    "createdAt": "2026-12-18T01:15:25.370Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161803,
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "description": "24小时AI自主科研系统，完全开源",
+    "url": "https://www.qbitai.com/2026/12/517821.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T11:48:44.000Z",
+    "createdAt": "2026-12-18T01:15:25.370Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Quantum Technology",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161804,
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "description": "国产算力生态迎来新变量",
+    "url": "https://www.qbitai.com/2026/12/517805.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T10:54:26.000Z",
+    "createdAt": "2026-12-18T01:15:25.370Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161800,
+    "title": "Terra’s Parting Shot",
+    "description": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-17T05:00:00.000Z",
+    "createdAt": "2026-12-18T01:15:17.761Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161787,
     "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
     "description": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",

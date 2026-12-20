@@ -1,5 +1,39 @@
 [
   {
+    "id": 2161814,
+    "title": "AI正在推动生物工程走向可编程时代 &#124; 分子之心张德强@MEET2027",
+    "description": "从预测结构到设计功能，生命科学迎来关键跃迁",
+    "url": "https://www.qbitai.com/2026/12/517993.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-19T00:48:24.000Z",
+    "createdAt": "2026-12-20T00:31:14.959Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161815,
+    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "description": "未来数学论文的价值更多体现在叙事上",
+    "url": "https://www.qbitai.com/2026/12/517995.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-19T00:44:48.000Z",
+    "createdAt": "2026-12-20T00:31:14.959Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161807,
     "title": "NASA Takes Quantum Communications to Skies",
     "description": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]",

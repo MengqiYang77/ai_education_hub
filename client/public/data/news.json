@@ -1,5 +1,58 @@
 [
   {
+    "id": 2161816,
+    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+    "description": "科学大模型正在突破人类感知极限",
+    "url": "https://www.qbitai.com/2026/12/518027.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-20T09:23:58.000Z",
+    "createdAt": "2026-12-21T00:56:32.623Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161817,
+    "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+    "description": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+    "url": "https://www.qbitai.com/2026/12/518015.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-20T07:04:25.000Z",
+    "createdAt": "2026-12-21T00:56:32.623Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161818,
+    "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+    "description": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+    "url": "https://www.qbitai.com/2026/12/518018.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-20T07:02:36.000Z",
+    "createdAt": "2026-12-21T00:56:32.623Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161814,
     "title": "AI正在推动生物工程走向可编程时代 &#124; 分子之心张德强@MEET2027",
     "description": "从预测结构到设计功能，生命科学迎来关键跃迁",

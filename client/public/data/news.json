@@ -1,5 +1,75 @@
 [
   {
+    "id": 2161819,
+    "title": "Hardening Neural Networks for Space",
+    "description": "&lt;p&gt;With recent &lt;a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\"&gt;excitement&lt;/a&gt; on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce &lt;a href=\"https://arxiv.org/abs/2610.27621\"&gt;Projection Healing&lt;/a&gt;, a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability.&lt;/p&gt; &lt;!--more--&gt; &lt;p class=\"post-origin\"&gt;This post is based on the paper",
+    "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-12-21T21:30:00.000Z",
+    "createdAt": "2026-12-22T03:03:57.923Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161820,
+    "title": "Learning Continually from Inference Compute",
+    "description": "&lt;div class=\"population-serving\"&gt; &lt;figure class=\"fig single wide\" data-label=\"fig:population-serving\" id=\"fig-population-serving\"&gt; &lt;div class=\"panels\"&gt; &lt;div class=\"panel\"&gt;&lt;img src=\"https://bair.berkeley.edu/static/blog/population-serving/figures/population_serving_bots.svg\" width=\"675\" height=\"270\" alt=\"Population serving. Today: the same model, theta with a lock, is served as identical copies, and its queries are not scored. Population serving: 1 perturb the source model theta_t, 2 serve and score: each perturbed copy theta_t plus sigma epsilon_i answers its own queries and collects a reward for each, 3 merge the copies into theta_t+1, which is served in the next serving window\" fetchpriority=\"high\" /&gt;&lt;/div&gt; &lt;/div&gt; &lt;figcaption&gt;&lt;span class=\"fignum\"&gt;Figure 1.&lt;/span&gt; &lt;strong&gt;Population serving.&lt;/strong&gt; &lt;em&gt;Left:&lt;/em&gt; today, every user is served the exact same model, and the compute spent serving it is not",
+    "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+    "imageUrl": null,
+    "source": "Berkeley BAIR",
+    "categoryId": null,
+    "publishedAt": "2026-12-21T20:54:00.000Z",
+    "createdAt": "2026-12-22T03:03:57.923Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161822,
+    "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+    "description": "聚焦物理世界感知和本体控制",
+    "url": "https://www.qbitai.com/2026/12/518393.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-21T18:26:18.000Z",
+    "createdAt": "2026-12-22T03:04:02.907Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161823,
+    "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+    "description": "行业首个RUA实时动态操作评测基准",
+    "url": "https://www.qbitai.com/2026/12/518311.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-21T08:34:59.000Z",
+    "createdAt": "2026-12-22T03:04:02.907Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161816,
     "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
     "description": "科学大模型正在突破人类感知极限",
@@ -135,6 +205,24 @@
     "region": "Global",
     "topic": "Space & Aerospace",
     "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161821,
+    "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+    "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis. It is a research platform designed for real-world scenarios such as emergencies and hard-to-reach environments, and both its hardware and software are developed entirely at IIT. [ Istituto Italiano di Tecnologia ] Mini Pupper 4 is now live on Kickstarter! Shame on you for already missing some of the early birds, but plenty of Puppers are still available. [ Kickstarter ] Thanks, Afreez! GENE.01 is now a product: a base, plus applications. The base is the robot, now in batch production. The applica",
+    "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+    "imageUrl": null,
+    "source": "IEEE Spectrum Robotics",
+    "categoryId": null,
+    "publishedAt": "2026-12-18T17:30:01.000Z",
+    "createdAt": "2026-12-22T03:03:58.644Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
       "WeChat Deep Dive"
     ]
   },

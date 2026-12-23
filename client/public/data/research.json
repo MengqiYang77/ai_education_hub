@@ -225,6 +225,51 @@
     "createdAt": "2026-12-21T00:57:06.710Z"
   },
   {
+    "id": 843740,
+    "title": "Evaluating Generative AI Training to Strengthen Vocational High School Teachers’ Competence in Assessment Development",
+    "abstract": "This research was aimed at evaluating the level of accomplishment of generative AI training purposes concerning teachers' competence development in assessment development in vocational education. It should be highlighted that there is limited information about the effectiveness of such training among assessment developers in the field of education. Evaluative methodology was used and based on the Goal-Oriented Evaluation paradigm. The sample consisted of 25 vocational high school teachers from various vocational fields who underwent generative AI training aimed at assessment development. Data was gathered using questionnaires and assessment product evaluation rubrics and was analyzed descriptively using mean scores, percentages, and qualitative description. Findings showed that the pre-training competence level of participants in terms of application of generative AI in assessment development was relatively low (mean = 2.20). After undergoing the training program, 88% of participants showed their skills in creating HOTS-based questions, 80% used analytic scoring rubrics, and 72% created project-based authentic assessment. Also, participants revealed positive perceptions about generative AI for learning evaluation (mean = 3.84) along with increased efficiency and diversity in assessment development. Therefore, according to descriptive findings, it can be said that there is an increase in participants' competences in assessment development after the training and it means that generative AI training positively influenced their work. At the same time, findings show that it is crucial for the efficient use of AI technology to possess assessment literacy, pedagogical competence, and reflection skills.",
+    "authors": "[\"H. D. Pradana\",\"R. Rusijono\",\"Irena Y. Maureen\",\"Gesita Septafi\"]",
+    "url": "https://doi.org/10.58421/gehu.v5i6.1616",
+    "pdfUrl": "https://journal-gehu.com/index.php/gehu/article/download/1616/2764",
+    "source": "Journal of General Education and Humanities",
+    "sourceId": "83289044bf079a9ae0d039e7490f65cc0b2d3d88",
+    "categoryId": null,
+    "topic": "AI Education",
+    "publishedAt": "2026-12-20",
+    "fetchedAt": "2026-12-23T02:00:35.348Z",
+    "createdAt": "2026-12-23T02:00:35.348Z"
+  },
+  {
+    "id": 843741,
+    "title": "The Use of Artificial Intelligence in Health Education for Quality Sustainable Education Process",
+    "abstract": "This study looks at how medical students view the use of artificial intelligence in health education, with a focus on how useful it is for learning, the ethical issues it raises, the changes it brings to culture, and the challenges in communication. In the spring semester of the 2025–2026 school year, 120 third-year medical students were interviewed in person. The interviews were semi-structured. People were chosen using a purposeful random method, and the information was looked at using a qualitative content analysis approach. The study shows that students see AI as a tool that can help improve learning by making it easier to get the latest medical information, tailor study materials to their needs, and use interactive simulations for clinical practice. They also link AI to continuous learning, research skills, and being prepared for a career. However, a lot of attention was given to bioethics, with issues like keeping data private, making sure everyone is treated fairly, being open about how algorithms work, and properly managing sensitive medical information becoming the main worries. Participants connected AI with innovation, making decisions based on evidence, and working together across different professions—tools like machine translation, telemedicine, and chatbots were mentioned. But they also expressed concerns about problems like incorrect data, technical issues, and becoming too reliant on AI. Students were important in pointing out that AI might not be able to handle complicated human feelings or give caring, understanding support. In the end, the results show that although AI can greatly change how health education is taught, it needs to be used carefully with strong teaching methods and ethical rules. This was talked about by Prayuda et al.in 2026. Medical curricula should therefore address AI literacy and give students opportunities to have access to AI-generated information critically while remaining attentive to the human aspects of care.",
+    "authors": "[\"Z. Altınay\",\"G. Dağlı\",\"F. Altınay\",\"Betul Yikici\"]",
+    "url": "https://doi.org/10.66388/rrem/18.4/76",
+    "pdfUrl": "https://journals.inmanifest.com/index.php/rrem/article/download/7848/5508",
+    "source": "Revista Romaneasca pentru Educatie Multidimensionala",
+    "sourceId": "6f7cf2c640aeca91d6e479d0bcb863700d3b2bb7",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-20",
+    "fetchedAt": "2026-12-23T02:00:35.348Z",
+    "createdAt": "2026-12-23T02:00:35.348Z"
+  },
+  {
+    "id": 843742,
+    "title": "Transforming Writing Instruction Through Generative Artificial Intelligence: Opportunities, Challenges, and Implications for Students’ Academic Literacy",
+    "abstract": "The development of generative artificial intelligence (GenAI) has transformed writing instruction by providing support for planning, idea development, revision, editing, and feedback. However, improvements in the quality of AI-assisted writing do not necessarily indicate growth in students’ independent writing abilities or academic literacy. This article aims to analyze the opportunities, challenges, and pedagogical implications of using GenAI in writing instruction and to develop a conceptual framework linking AI use with cognitive engagement, learner agency, self-regulation, and academic literacy. The study adopts a conceptually oriented critical literature review. The sources examined include empirical studies on GenAI in writing instruction, the quality of automated feedback, writer engagement, and guidelines for the use of AI in education. Thematic analysis was conducted to identify patterns, differences in findings, and pedagogical implications. The synthesis suggests that GenAI can broaden access to feedback and support revision, but its effectiveness depends on the learning context, feedback quality, and students’ active involvement in evaluating AI-generated outputs. Unstructured use may undermine independent thinking, weaken source-evaluation skills, and raise concerns about academic integrity. This article proposes a conceptual framework that distinguishes three dimensions of learning outcomes: the quality of AI-assisted writing products, independent writing ability, and academic literacy. GenAI integration should be aligned with learning objectives and accompanied by information verification, documentation of the revision process, transparency about AI use, and teacher guidance. The proposed framework can serve as a foundation for future empirical research examining the effectiveness of GenAI integration in writing instruction.",
+    "authors": "[\"Hasnah Faizah\",\"Yeni Maulina\",\"Nurul Aini\",\"Riski Alfalah\"]",
+    "url": "https://doi.org/10.62951/ijer.v3i4.586",
+    "pdfUrl": "https://international.aripi.or.id/index.php/IJER/article/download/586/389",
+    "source": "International Journal of Educational Research",
+    "sourceId": "6102f181eb64d4cad708275654dd619298208e14",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-20",
+    "fetchedAt": "2026-12-23T02:00:35.348Z",
+    "createdAt": "2026-12-23T02:00:35.348Z"
+  },
+  {
     "id": 843657,
     "title": "Teaching “Artist Intelligence” with and Without the Use of “Artificial Intelligence”: Preliminary Exploration in Graphic Design Education",
     "abstract": null,
@@ -688,6 +733,36 @@
     "publishedAt": "2026-12-18",
     "fetchedAt": "2026-12-22T03:04:25.182Z",
     "createdAt": "2026-12-22T03:04:25.182Z"
+  },
+  {
+    "id": 843743,
+    "title": "AI literacy in Australian health libraries and the role of librarians",
+    "abstract": "As artificial intelligence (AI) becomes increasingly integrated into healthcare research and information services, health professionals need the skills to responsibly use and critically evaluate AI. Health librarians already bring expertise in information literacy, searching, critical appraisal, evidence-based practice, research support, teaching and information governance that can provide a strong foundation for AI literacy education. However, effective AI literacy also requires additional understanding of AI systems, their limitations, bias, data, probabilistic outputs and need for human oversight.This paper examines the relationship between established health librarian competencies and emerging AI literacy needs, drawing on current literature and professional competency frameworks. It also introduces an Australian study supported by the Anne Harrison Award that will use a national survey followed by interviews to explore current AI literacy education practices, librarians’ involvement, and the professional and organisational conditions that enable or constrain their contribution. The study aims to inform professional development and identify opportunities to strengthen health librarians’ role in responsible AI literacy education across healthcare and research environments.",
+    "authors": "[\"H. Jamali\",\"M. Dehghani\"]",
+    "url": "https://doi.org/10.55999/johila.v6i3.269",
+    "pdfUrl": "https://www.johila.org/index.php/Johila/article/download/269/345",
+    "source": "Journal of Health Information and Libraries Australasia",
+    "sourceId": "6bdaec5a188fa2b491feaa4f7e4d92583b0774ad",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-18",
+    "fetchedAt": "2026-12-23T02:00:35.348Z",
+    "createdAt": "2026-12-23T02:00:35.348Z"
+  },
+  {
+    "id": 843755,
+    "title": "Service Robot Acceptance at an Educational Reception Desk: A Mixed-Methods Study of Perceived Usefulness, Sociability, and Trust",
+    "abstract": "Service robots increasingly support reception services, but acceptance in educational settings remains context-dependent. This embedded mixed-methods study examined a non-humanoid concierge robot at a Swiss agricultural education institution. Forty-eight adult respondents completed adapted German scales measuring perceived sociability (PS), trust, perceived usefulness (PU), and behavioral intention (BI), and provided 104 valid responses to five open-ended questions. OLS regression showed that BI was positively associated with PU (standardized β = 0.670) and PS (β = 0.503), while trust had a conditional negative coefficient (β = −0.250); the model explained 78.5% of BI variance. Nested five-fold LASSO yielded mean test-fold R2 values of 0.669 for scale predictors and 0.627 for item predictors; Random Forest yielded 0.500. Predictor-only clustering identified higher- and lower-evaluation profiles with modest separation (silhouette = 0.301). Two human coders independently coded the open-ended responses (Cohen’s κ = 0.86); about two thirds of the 104 coding units concerned technical, content-related, and interpersonal requirements. We integrated quantitative and qualitative findings at the aggregate level, not to validate or verify person-level profiles. The results identify functional utility as an acceptance-related signal and motivate hypotheses for adaptive concierge interaction. Small-sample predictive estimates, response-format limitations, and recruitment by active approach limit generalization.",
+    "authors": "[\"O. Christ\",\"Selin Sengül\",\"P. Meier\",\"Marc Zeugin\",\"Brigitte Meier\"]",
+    "url": "https://doi.org/10.3390/computers15120964",
+    "pdfUrl": "https://www.mdpi.com/2073-431X/15/12/964/pdf",
+    "source": "Computers",
+    "sourceId": "092989f532326b97e31602f713b6fa944bbc1aa0",
+    "categoryId": null,
+    "topic": "Robotics",
+    "publishedAt": "2026-12-18",
+    "fetchedAt": "2026-12-23T02:00:53.775Z",
+    "createdAt": "2026-12-23T02:00:53.775Z"
   },
   {
     "id": 843609,
@@ -1170,6 +1245,36 @@
     "createdAt": "2026-12-22T03:05:13.712Z"
   },
   {
+    "id": 843739,
+    "title": "Artificial Intelligence in 21st-century education: adaptive learning, intelligent tutoring and human-Artificial Intelligence complementarity",
+    "abstract": "This paper presents a critical narrative review of the role of artificial intelligence (AI) in contemporary education, focusing on personalised learning, adaptive educational systems, intelligent tutoring systems and human-AI complementarity. The review examines relevant academic literature and institutional reports through a thematic analytical framework covering pedagogical personalisation, AI-supported instructional mechanisms, comparative educational models and ethical governance. The synthesis distinguishes established intelligent tutoring and knowledge-tracing approaches from emerging generative AI applications, highlighting their different capabilities and limitations. The reviewed literature suggests that AI-based systems can support adaptive content delivery, monitor learners’ progress, and provide timely feedback, while human educators remain essential for interpreting learners’ results in their educational context, ethical judgment, and pedagogical decision-making. The comparative analysis identifies human-AI complementarity as a conceptual approach for integrating technological capabilities with teacher oversight rather than as an empirically validated outcome of the present study. The paper contributes an integrated perspective on the pedagogical, technical and ethical conditions for responsible AI adoption in educational environments.",
+    "authors": "[\"Raluca Alexandra Albescu\",\"C. Rotună\"]",
+    "url": "https://doi.org/10.33436/v36i4y202607",
+    "pdfUrl": "https://doi.org/10.33436/v36i4y202607",
+    "source": "Revista Română de Informatică și Automatică",
+    "sourceId": "9cc0faae2c96fae6f1bf474a7649cd7a1b331698",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-17",
+    "fetchedAt": "2026-12-23T01:59:56.129Z",
+    "createdAt": "2026-12-23T01:59:56.129Z"
+  },
+  {
+    "id": 843744,
+    "title": "Generative Artificial Intelligence and Assessment Reform in Higher Education: Navigating Academic Integrity, Competency-Based Evaluation and Cognitive Equity",
+    "abstract": "The rapid proliferation of Generative Artificial Intelligence (GenAI) has precipitated an unprecedented epistemic and operational crisis in higher education assessment. Traditional evaluative instruments— such as take-home essays, standardized summative examinations, coding assignments, and literature summaries—are increasingly vulnerable to automated completion by large language models (LLMs) and multimodal AI systems. Rather than treating GenAI merely as a policing problem to be solved through unreliable AI-detection software, this research paper argues that the AI disruption exposes longstanding pedagogical vulnerabilities in rote-oriented, product-focused testing. Situating global educational shifts alongside India’s National Education Policy (NEP) 2020 and competency-based evaluation mandates, this study critically examines the transition from summative product verification to process-oriented, authentic, and dialogic assessment. It analyzes key architectural reforms including AI-resilient task design, structured human-AI co-creation frameworks, oral viva-voce defenses, e-portfolios, and programmatic assessment. Furthermore, the paper interrogates critical ethical tensions surrounding algorithmic bias, cognitive offloading, linguistic equity in multilingual contexts, and institutional governance. It concludes that sustainable assessment reform requires cultivating critical AI literacy among faculty and students while anchoring evaluation in higher-order metacognition, ethical judgment, and verifiable human reasoning.",
+    "authors": "[\"Rukmani Sharma\",\"Mukesh Sharma\",\"Chandra Mukesh Swami\"]",
+    "url": "https://doi.org/10.64388/ire1726904",
+    "pdfUrl": "https://www.irejournals.com/formatedpaper/1726904.pdf",
+    "source": "Iconic research and engineering journals",
+    "sourceId": "b9195dbe4d685780d4ef511b71aa280e44b32e3e",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-17",
+    "fetchedAt": "2026-12-23T02:00:35.348Z",
+    "createdAt": "2026-12-23T02:00:35.348Z"
+  },
+  {
     "id": 843614,
     "title": "Vicarious Fluency: Generative AI, Learner Agency and Authorship in English and Spanish Language Education A Corpus-Assisted Analysis of Institutional Guidelines",
     "abstract": "Generative AI has made fluent learner texts easier to produce, but it has also unsettled a central evidentiary assumption of language education: that submitted linguistic performance bears a reasonably interpretable relation to the learner's own competence. This article examines how public institutional guidance and related scholarly materials on generative AI construct the boundary between legitimate language support, learner agency, authorship, and what is here called vicarious fluency. The study draws on a corpus-assisted documentary analysis of 78 public items, of which 74 were coded as analyzable for AI-related pedagogical risk. The corpus includes international guidance, university policies, writing and teaching resources, language education documents, and recent academic sources in English and Spanish. Findings show that AI is overwhelmingly framed as a tool or support mechanism rather than as co-author, translator, or autonomous producer: 57 documents, or 77.0% of the analyzable corpus, use primarily instrumental naming. Transparency and human oversight appear frequently, yet the stricter connection between process and assessment markers is comparatively rare. The dominant risk pattern is medium rather than high. The article argues that vicarious fluency emerges precisely within this moderate zone, where AI-assisted textual polish may remain institutionally acceptable while only partially evidencing internalized, transferable, and independently demonstrable linguistic competence.",
@@ -1558,6 +1663,21 @@
     "publishedAt": "2026-12-16",
     "fetchedAt": "2026-12-22T03:05:22.214Z",
     "createdAt": "2026-12-22T03:05:22.214Z"
+  },
+  {
+    "id": 843756,
+    "title": "Integrating Mobile Robots and Virtual Reality in Engineering Education: A Proof‐of‐Concept Study of a Personalized Learning Approach",
+    "abstract": "\n This study reports a proof‐of‐concept evaluation of an educational environment that integrates a mobile robot, virtual reality (VR), and a large language model (LLM)‐mediated tutor within a compulsory signals and systems course for junior undergraduates in a robotics engineering program. All participants completed a hands‐on vibration‐signal analysis project using a custom‐built mobile robot. The experimental group additionally engaged with an immersive VR application in which profile‐associated gamification elements were activated from an LLM‐generated personality and motivational profile through a predefined rule‐based mapping. The automatic transfer of individual learner profiles into every quiz conversation with the tutor was not verified in the implementation. A quasi‐experimental design was employed to assess the practical implementation of the environment and to investigate learning‐related, affective, engagement, and usability outcomes. The sample comprised 17 students, nine of whom opted into the VR condition (experimental group) and eight of whom did not (control group). No statistically significant differences were observed between groups in individually assessed academic performance, rubric‐based skills development, perceived learning gains, or engagement after correction for multiple comparisons. The most notable unadjusted trend was an increase in interest among the experimental group, although this effect was not statistically significant after adjustment. The VR system demonstrated moderate usability, and qualitative feedback highlighted technical and ergonomic areas requiring improvement. These results support the technical and instructional feasibility of integrating robotics, VR, profile‐associated gamification, and an LLM‐mediated tutor in an authentic engineering course, but do not provide conclusive evidence of enhanced learning outcomes. Further research with larger samples and extended durations is necessary to determine educational effectiveness.",
+    "authors": "[\"Luis Montesinos\",\"Juana Isabel Méndez\",\"Mario Rojas\",\"O. Mata\",\"Pedro Ponce\"]",
+    "url": "https://doi.org/10.1002/cae.70306",
+    "pdfUrl": "",
+    "source": "Computer Applications in Engineering Education",
+    "sourceId": "6008902776ecc6ba77eb35d5c4f6f93134c209ab",
+    "categoryId": null,
+    "topic": "Robotics",
+    "publishedAt": "2026-12-16",
+    "fetchedAt": "2026-12-23T02:00:53.775Z",
+    "createdAt": "2026-12-23T02:00:53.775Z"
   },
   {
     "id": 843444,
@@ -2820,6 +2940,36 @@
     "createdAt": "2026-12-20T00:32:40.210Z"
   },
   {
+    "id": 843745,
+    "title": "Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System",
+    "abstract": "Through research, collaboration, and innovation, Ithaka S+R informs policy, guides strategies, and builds evidence-based tools to broaden access to postsecondary education, improve student and workforce outcomes, and advance scholarship. Ithaka S+R is part of",
+    "authors": "[\"Ruby MacDougall\",\"Dylan Ruediger\"]",
+    "url": "https://doi.org/10.18665/sr.327319",
+    "pdfUrl": "https://sr.ithaka.org/wp-content/uploads/2026/12/SR-Report-Negotiating-AI-Literacy.12.14.26.pdf",
+    "source": "Semantic Scholar",
+    "sourceId": "c3c8fe08c4630676a8767d097698b0662d19f5ec",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-14",
+    "fetchedAt": "2026-12-23T02:00:35.349Z",
+    "createdAt": "2026-12-23T02:00:35.349Z"
+  },
+  {
+    "id": 843746,
+    "title": "Integrating Artificial Intelligence Across Industrial Engineering Curricula Through Competency-Aligned Pedagogy and Accountable Governance",
+    "abstract": "Artificial intelligence is altering both Industrial Engineering practice and the conditions under which industrial engineers learn. Curriculum responses that add a stand-alone AI subject or permit unrestricted tool use are insufficient when competence also depends on disciplinary judgement, cognitive development, assessment validity, responsible use, and institutional capacity for renewal. This conceptual study develops an evidence-informed architecture for embedding AI across undergraduate and graduate Industrial Engineering curricula. The study used a conceptual-framework development design combining theory-synthesis and model-building principles for conceptual research with conceptual framework analysis and an integrative, purposive evidence review. Peer-reviewed engineering-education, AI-literacy, assessment, human–AI interaction, curriculum, and governance literature was triangulated with accreditation references and official Indonesian policy. The study produced three linked curriculum layers: disciplinary and AI competency progression; pedagogy and assessment aligned with cognitive demand; and accountable governance for implementation and continuous improvement. It also produced four AI-use assessment conditions, a curriculum-domain mapping, a RACI responsibility model, and a phased implementation roadmap. Revised Bloom’s taxonomy functions as a cognitive design lens, while constructive alignment links outcomes, activities, AI-use conditions, and evidence of attainment. Indonesia is used as the principal implementation context. The proposed architecture is a testable design proposition rather than a validated universal curriculum model.\n ",
+    "authors": "[\"Ikhwan Arief\",\"Asmuliardi Muluk\"]",
+    "url": "https://doi.org/10.17977/um065.v6.i12.2026.14",
+    "pdfUrl": "https://journal3.um.ac.id/index.php/fip/article/download/9068/5614",
+    "source": "Jurnal Pembelajaran Bimbingan dan Pengelolaan Pendidikan",
+    "sourceId": "019a4b19668541b9952370e95902f5e136eddf16",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-14",
+    "fetchedAt": "2026-12-23T02:00:35.349Z",
+    "createdAt": "2026-12-23T02:00:35.349Z"
+  },
+  {
     "id": 843438,
     "title": "The Development and Validation of an Educational Leadership Model for Effective AI Integration into Higher Education",
     "abstract": null,
@@ -3585,6 +3735,51 @@
     "createdAt": "2026-12-19T01:03:14.163Z"
   },
   {
+    "id": 843747,
+    "title": "AI Literacy and Attitudes Toward ArtificialIntelligence Among Iranian Pre-Serviceefl Teachers: A Correlational Study",
+    "abstract": "Artificial intelligence (ai) has the potential to substantially transform English lan-guage instruction, yet little is known about pre-service efl teachers’ attitudes and ai literacy to adopt this technolog y in their future lessons. To bridge this gap, a quantitative correlational study was conducted examining the relationship between attitudes toward ai among a group of pre-service efl teachers and their level of ailiteracy in the underrepresented Iranian setting. Data were collected through vali-dated instruments. The findings suggest that participants had generally favorable attitudes toward ai’s role in education, accompanied by a moderate level of ai lit-eracy overall. Moreover, a positive, moderate-to-strong relationship was identified, indicating that greater literacy levels align with more positive attitudes. Subscale analyses further revealed that all four ai-literacy dimensions (knowledge, skills, awareness, ethics) were significantly associated, with attitudes, practical ai skills and awareness showing the strongest positive associations. Yet, the moderate-to-strong strength of this connection indicates that attitudes are not exclusively determined by ai literacy. Contextual elements like institutional support, curriculum structure, and practical experience may also play a significant role. Overall, the findings sug-gest that ai literacy and teacher attitudes, while positively related, capture distinct dimensions of pre-service teachers’ professional preparedness, underscoring the need for teacher education programs to address both concurrently. Consequently, effective teacher training for ai-enhanced education requires comprehensive pro-grams that simultaneously develop technical proficiency, ethical awareness, and critical evaluative skills, enabling pedagogically sound and responsible integration.",
+    "authors": "[\"Arezoo Ashoori Tootkaboni\"]",
+    "url": "https://doi.org/10.17533/udea.ikala.363840",
+    "pdfUrl": "https://revistas.udea.edu.co/index.php/ikala/article/download/363840/20822615",
+    "source": "Ikala: Revista de Lenguaje y Cultura",
+    "sourceId": "9a1c4487602b6ef8ad9325d0cae4cb2c5cbd4119",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-11",
+    "fetchedAt": "2026-12-23T02:00:35.349Z",
+    "createdAt": "2026-12-23T02:00:35.349Z"
+  },
+  {
+    "id": 843748,
+    "title": "Developing an Open Literature Search Education Resource: A Step-by-Step Guide for Health Students Using AI in Systematic Literature Searching",
+    "abstract": "STEG is an interactive online resource developed at the Norwegian University of Science and Technology (NTNU) to meet the growing need for practical guidance in systematic literature searching among health students. The resource covers the full search process—from defining a research question to documenting searches—and integrates AI support directly into each step of the literature search workflow. STEG combines clear design, interactive elements, and example-based guidance. It demonstrates how AI tools and database functionalities can be used in literature searching, promoting AI literacy and critical use of AI. Developed collaboratively with librarians, faculty, and students, it offers workflow‑based guidance rather than general AI advice. STEG is Norway’s first open resource that combines systematic searching with applied AI literacy.",
+    "authors": "[\"Una Ersdal\",\"Magnus Solum\"]",
+    "url": "https://doi.org/10.32384/jeahil22735",
+    "pdfUrl": "https://ojs.eahil.eu/JEAHIL/article/download/735/633",
+    "source": "Journal of EAHIL",
+    "sourceId": "457c85315538447d3ac00c202ee07e4b919d77ae",
+    "categoryId": null,
+    "topic": "AI Education",
+    "publishedAt": "2026-12-11",
+    "fetchedAt": "2026-12-23T02:00:35.349Z",
+    "createdAt": "2026-12-23T02:00:35.349Z"
+  },
+  {
+    "id": 843749,
+    "title": "Generative Artificial Intelligencein Higher Education: Implicationsfor Language Diversity and Epistemic Inclusion in the Global South",
+    "abstract": "This convergent mixed-methods study combines descriptive quantitative data with qualitative field notes generated concurrently during a broader international research project aiming to examine the implications of generative artificial in-telligence (Genai) for language diversity, academic knowledge production and epistemic inclusion in higher education. The study encompassed data collected from 122survey responses from scholars across 30countries, 73.8% of whom were affiliated to educational institutions based in the Global South, and yielded contextual and interpretive data from field notes taken in face-to-face and online project interactions. Drawing on language ecolog y, epistemic justice, and decolo-nial perspectives, the findings reveal a central tension between multilingual access and structural transformation. Over 80% of respondents perceived Genai as a useful tool for translation, multilingual research, and access to knowledge across languages, while 86.1% recognized the prominent status of English in academic knowledge production, and 64.8% perceived artificial intelligence as strengthen-ing the role of English in academic publication. Descriptive Global South-Global North comparisons further suggest that recognition of English prominence was high in both groups, cautioning against interpreting this as mere geopolitical bi-naries. The integrated findings also reveal uneven institutional conditions and reiterated concerns regarding linguistic standardization, institutional policy lag, ai literacy, data practices, and epistemic dependency. The study argues that mul-tilingual access through this technolog y should not be equated with multilingual or epistemic inclusion, that is, artificial intelligence may facilitate participation in academic communication without necessarily transforming the linguistic and epistemic hierarchies through which knowledge is recognized and legitimized.",
+    "authors": "[\"K. Finardi\"]",
+    "url": "https://doi.org/10.17533/udea.ikala.364065",
+    "pdfUrl": "https://revistas.udea.edu.co/index.php/ikala/article/download/364065/20822555",
+    "source": "Ikala: Revista de Lenguaje y Cultura",
+    "sourceId": "109887111f9dd2d7ed2862ac68c338f51f39ff19",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-11",
+    "fetchedAt": "2026-12-23T02:00:35.349Z",
+    "createdAt": "2026-12-23T02:00:35.349Z"
+  },
+  {
     "id": 843371,
     "title": "Advancing Proteomics With DIA and AI: A Review and Insights From the Third AOHUPO Online Educational Series.",
     "abstract": null,
@@ -3898,6 +4093,21 @@
     "publishedAt": "2026-12-10",
     "fetchedAt": "2026-12-19T01:03:33.039Z",
     "createdAt": "2026-12-19T01:03:33.039Z"
+  },
+  {
+    "id": 843750,
+    "title": "Artificial Intelligence-Based Investment Recommendations and Investor Decision-Making: The Roles of Algorithmic Trust and Financial Literacy",
+    "abstract": "AI-based investment recommendations can assist retail investors, but their relevance depends on how users judge the technology and evaluate financial information. This study examined the association between AI-Based Investment Recommendations and Investor Decision-Making, with Algorithmic Trust as a mediator and Financial Literacy as a moderator. A cross-sectional survey of 300 Indonesian retail stock investors recruited through purposive sampling was analyzed using partial least squares structural equation modeling (PLS-SEM) in SmartPLS 4. Financial Literacy was operationalized as an observed score from five objective knowledge questions (0–5). Perceived AI recommendation quality was positively associated with Algorithmic Trust (β = 0.478, p < 0.001) and Investor Decision-Making (β = 0.239, p < 0.001). Algorithmic Trust (β = 0.243, p < 0.001) and Financial Literacy (β = 0.229, p < 0.001) were also positively associated with decision-making. Complementary partial mediation was supported (β = 0.116, p < 0.001), as was a positive interaction between recommendation quality and Financial Literacy (β = 0.174, p = 0.001), although the interaction effect was small. The mean financial knowledge score was 2.233 out of 5. By distinguishing perceived recommendation quality, trust, and objective financial knowledge, the model provides evidence of a conditional association in Indonesian retail investment decisions. The findings support transparent recommendation design and financial education that encourages critical evaluation of AI advice, without establishing causal effects or realized investment performance.",
+    "authors": "[\"Debby Arisandi\",\"Utami Merdekawati\"]",
+    "url": "https://doi.org/10.62794/je3s.v7i6.750",
+    "pdfUrl": "https://journal.feb-unm.com/index.php/JE3S/article/download/750/366",
+    "source": "Journal of Economic Education and Entrepreneurship Studies",
+    "sourceId": "e514347d0afa17165b9b36ae655a54d3d5791923",
+    "categoryId": null,
+    "topic": "AI Education",
+    "publishedAt": "2026-12-10",
+    "fetchedAt": "2026-12-23T02:00:35.350Z",
+    "createdAt": "2026-12-23T02:00:35.350Z"
   },
   {
     "id": 843330,
@@ -4333,6 +4543,21 @@
     "publishedAt": "2026-12-09",
     "fetchedAt": "2026-12-22T03:05:13.712Z",
     "createdAt": "2026-12-22T03:05:13.712Z"
+  },
+  {
+    "id": 843751,
+    "title": "Students as Partners in AI Innovation: Co-Creating the Future Digital Experience",
+    "abstract": "Students are often positioned as users of AI-enabled services rather than partners in their development. This poster examines how Student Futures Navigators and Student Engagement Assistants are working with Student and Library Services at Teesside University to co-create the introduction and delivery of AI-enabled experiences for the wider student body.\n  \n Aligned to the University’s Future Facing Learning strategy, these experiences use AI-enabled career development, immersive simulation and creative digital tools to strengthen students’ AI literacy, critical judgement, digital confidence, professional development, professional identity and employability across authentic learning, student support and employability development contexts.\n  \n Informed by contemporary Students-as-Partners approaches to AI literacy and co-creation (Partridge et al., 2024) and aligned with Jisc’s work on involving students as partners in digital transformation (Jisc, 2026), the initiative positions student peer workers as active contributors rather than solely users of technology.\n  \n Peer workers are introduced to the AI-enabled tools and invited to draw on that experience to co-design how opportunities are presented to other students, helping to ensure that experiences reflect students’ questions, perspectives and support needs.\n  \n The poster presents peer workers' reflections on their contribution to the initiative and their own development, including AI literacy, critical judgement, digital confidence, professional identity and employability. Drawing on student reflections and practice-based observations, it considers how co-creation and peer-led activity can bring authentic student perspectives to AI-enabled experiences while supporting critical engagement with both the opportunities and limitations of AI.\n  \n The emerging insights may inform future student-staff partnership approaches to AI-enabled service innovation and digital transformation across higher education.",
+    "authors": "[\"Donna Hay\",\"Jack K. Oliver\"]",
+    "url": "https://doi.org/10.14293/ffl27.000062.v1",
+    "pdfUrl": "https://doi.org/10.14293/ffl.27000042.v1",
+    "source": "Students as Partners in AI Innovation: Co-Creating the Future Digital Experience",
+    "sourceId": "1401c2345f5bfac624926d578fc6dc105e3b77af",
+    "categoryId": null,
+    "topic": "AI Education",
+    "publishedAt": "2026-12-09",
+    "fetchedAt": "2026-12-23T02:00:35.350Z",
+    "createdAt": "2026-12-23T02:00:35.350Z"
   },
   {
     "id": 843229,
@@ -4935,6 +5160,21 @@
     "createdAt": "2026-12-17T02:05:04.206Z"
   },
   {
+    "id": 843752,
+    "title": "Generative AI integration and academic integrity: the roles of self-efficacy and AI literacy",
+    "abstract": "Generative artificial intelligence (GenAI) tools such as ChatGPT are rapidly permeating higher education, giving rise to a central tension: These tools may bolster the confidence of higher education students in their own academic skills, yet they can simultaneously be associated with opportunities for academic dishonesty. This study is based on the theory of planned behavior and Bandura's social cognitive theory, which provide the theoretical foundation for a moderated mediation model where academic self-efficacy is the mediator of the relationship between GenAI integration and academic integrity, and AI literacy is the moderator in the first stage of the indirect pathway. The study was conducted on undergraduate and graduate students enrolled in degree programs at public and private sector universities in Pakistan. The data were collected from 412 students using a structured questionnaire. Hayes's PROCESS macro (Model 7) was used to test the proposed first-stage moderated mediation model. Academic self-efficacy was positively related to academic integrity, and AI literacy significantly moderated the relationship between GenAI integration and academic self-efficacy. The results also revealed that the positive indirect effect of GenAI integration on academic integrity via academic self-efficacy was stronger with higher levels of AI literacy. This direct association between GenAI integration and academic integrity was not significant after accounting for academic self-efficacy. These findings provide an integrated account of the relationship among GenAI integration, academic self-efficacy, AI literacy, and academic integrity in higher education.",
+    "authors": "[\"Muhammad Umair\",\"Bushra Khalid\",\"M. Škoda\",\"Simona Hašková\",\"Waqar Ahmad\",\"Nirajan Dhungana\"]",
+    "url": "https://doi.org/10.54899/iij.v20i4.1866",
+    "pdfUrl": "https://ojs.interpersonajournal.com/index.php/ojs/article/download/1866/1852",
+    "source": "Interpersona : An International Journal on Personal Relationships",
+    "sourceId": "013f5bc9a0ed0335c6856c6ed299cf8a83d73c4d",
+    "categoryId": null,
+    "topic": "AI Education",
+    "publishedAt": "2026-12-08",
+    "fetchedAt": "2026-12-23T02:00:35.350Z",
+    "createdAt": "2026-12-23T02:00:35.350Z"
+  },
+  {
     "id": 843203,
     "title": "AI-supported mathematics learning and pre-service teachers' perceived mathematics achievement: the mediating roles of digital literacy and self-regulated learning",
     "abstract": "\n \n The growing adoption of artificial intelligence (AI) in higher education has transformed mathematics teaching and learning through personalized, adaptive and data-informed approaches. AI has brought about a revolution in mathematics education by introducing adaptive, data-informed approaches and personalized learning methods. However, there is still little empirical evidence regarding the translation of AI-supported mathematics learning into academic success through mechanisms related to learners in teacher education settings. This study aims to investigate the perceived mathematics achievement of pre-service mathematics teachers as a result of the direct and indirect association of AI-supported mathematics learning in the dimensions of digital literacy (DL) and self-regulated learning (SRL).\n \n \n \n Guided by the positivist paradigm, the study employed a quantitative cross-sectional correlational survey design. The data were collected from pre-service mathematics teachers in selected Colleges of Education in Ghana using validated structured questionnaires. The hypothesized associations and indirect effects between the study variables were tested using structural equation modeling (SEM).\n \n \n \n The findings indicated that AI-supported mathematics learning was significantly associated with perceived mathematics achievement, DL and SRL among pre-service mathematics teachers. Additionally, DL and SRL partially mediated the association between AI-supported mathematics learning and perceived mathematics achievement. The findings indicate that AI in mathematics education is effective not only due to the technology being available but also through digital competencies in learners and their SRL.\n \n \n \n This study builds on existing research on the use of AI in mathematics education by providing empirical evidence on the mediating roles of DL and SRL between AI-supported mathematics learning and mathematics education outcomes in teacher education in Ghana.\n",
@@ -5188,6 +5428,21 @@
     "publishedAt": "2026-12-07",
     "fetchedAt": "2026-12-16T09:43:38.480Z",
     "createdAt": "2026-12-16T09:43:38.480Z"
+  },
+  {
+    "id": 843753,
+    "title": "The AI literacy of university students in English courses: A study at a Vietnamese university",
+    "abstract": "Generative artificial intelligence (AI) has increasingly been adopted in language education, significantly improving English language learning, including vocabulary, listening, speaking, reading, and writing. Although studies of its use in higher education in general are rapidly growing, there has not been enough attention to students’ AI literacy, especially their critical, ethical, and effective use of AI. This paper aims to explore AI literacy and patterns of AI use among learners in English courses in the Vietnamese higher education context, examining the relationship between learners’ English outcomes and their AI literacy. An explanatory sequential mixed-methods design was used in this study. While quantitative data were collected through a questionnaire administered to 400 undergraduate students from a university in Vietnam, semi-structured interviews were conducted with 20 students and 10 English lecturers to support the survey findings with deeper insights. The findings show that learners in this study demonstrate a moderate level of AI literacy and that their practical AI skills are stronger than their critical evaluation and ethical awareness. Additionally, AI literacy was found to contribute positively to students’ improvement in English acquisition, including vocabulary, writing, and learning autonomy. However, some limitations associated with AI overreliance, academic integrity, and misinformation persisted. The research underscores the effective integration of AI literacy into English curricula in an ethical, critical, and responsible way, leading to effective and meaningful AI-assisted language learning.",
+    "authors": "[\"Tung Nhu Nguyen\",\"Thao Thi Bich Nguyen\",\"Truc Thanh Tran\"]",
+    "url": "https://doi.org/10.55493/5019.v16i1.6394",
+    "pdfUrl": "https://archive.aessweb.com/index.php/5019/article/download/6394/9183",
+    "source": "International Journal of English Language and Literature Studies",
+    "sourceId": "ca8ff634d8888f6df750546b3615c9cd463a6837",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-07",
+    "fetchedAt": "2026-12-23T02:00:35.350Z",
+    "createdAt": "2026-12-23T02:00:35.350Z"
   },
   {
     "id": 843233,
@@ -5683,6 +5938,21 @@
     "publishedAt": "2026-12-05",
     "fetchedAt": "2026-12-17T02:05:04.206Z",
     "createdAt": "2026-12-17T02:05:04.206Z"
+  },
+  {
+    "id": 843754,
+    "title": "The hidden costs of generative AI in higher education: a systematic review of cognitive, Behavioural, and academic risks",
+    "abstract": "The rapid integration of generative artificial intelligence (GenAI) into higher education has created opportunities for learning while raising concerns about its potential cognitive, behavioural, and academic consequences. This systematic review examines these risks and explores their implications for students and higher education institutions. The conceptual foundation is grounded in Self-Regulated Learning Theory which explains how students regulate their cognitive processes and learning behaviours, providing a framework for understanding potential GenAI-related risks to learning and academic performance. The included research encompasses surveys, qualitative investigations, and experimental and quasi-experimental designs across diverse educational contexts. Findings indicate concerns involving cognitive offloading, reduced independent reasoning, cognitive fatigue, AI dependence, procrastination, assignment delegation, academic integrity, and the reliability of AI-generated information. However, the evidence also demonstrates potential benefits for writing development, feedback, and problem-solving when AI is incorporated into structured learning activities. The review highlights that outcomes depend on patterns of use, student engagement, and instructional design. It recommends strengthening AI literacy, establishing transparent institutional policies, and designing assessments that preserve independent thinking and academic responsibility. By integrating three interconnected risk domains, this review provides a comprehensive perspective on the challenges of GenAI adoption and identifies priorities for future research into responsible educational integration.",
+    "authors": "[\"Muhammad bin Saleh Al-Shizawi\",\"A. Tuleubekov\",\"Christian Andrés Mazón López\",\"Rami Masadeh\"]",
+    "url": "https://doi.org/10.54899/iij.v20i4.2227",
+    "pdfUrl": "https://ojs.interpersonajournal.com/index.php/ojs/article/download/2227/1814",
+    "source": "Interpersona : An International Journal on Personal Relationships",
+    "sourceId": "a7d118fdbf6903c7d7c3bb3a8e3ad639752339a8",
+    "categoryId": null,
+    "topic": "Policy & Ethics",
+    "publishedAt": "2026-12-05",
+    "fetchedAt": "2026-12-23T02:00:35.350Z",
+    "createdAt": "2026-12-23T02:00:35.350Z"
   },
   {
     "id": 843205,

@@ -1,5 +1,329 @@
 [
   {
+    "id": 2161826,
+    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "description": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T22:28:49.000Z",
+    "createdAt": "2026-12-23T01:58:28.700Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161827,
+    "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+    "description": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T21:57:06.000Z",
+    "createdAt": "2026-12-23T01:58:28.700Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161828,
+    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+    "description": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T20:29:55.000Z",
+    "createdAt": "2026-12-23T01:58:28.700Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161829,
+    "title": "Space Out in the Large Magellanic Cloud",
+    "description": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. [&#8230;]",
+    "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T15:57:10.000Z",
+    "createdAt": "2026-12-23T01:58:28.700Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161833,
+    "title": "Inaugural ProtoStar Challenge Reveals What it Takes To Reuse Scientific Data",
+    "description": "&lt;p&gt; &lt;img loading=\"lazy\" src=\"https://www.cmu.edu/news/sites/default/files/styles/listings_desktop_1x_/public/2026-12/261113B_ProtoStar_Challenge_sm_010.JPG.webp?h=eb133e47&amp;itok=u3fLOyDB\" width=\"900\" height=\"508\" alt=\"Students present at the ProtoStar Challenge\"&gt; &lt;/p&gt; Carnegie Mellon University Libraries is helping build the research infrastructure needed to make scientific data usable by researchers and artificial intelligence systems.",
+    "url": "https://www.cmu.edu/news/stories/archives/2026/december/inaugural-protostar-challenge-reveals-what-it-takes-to-reuse-scientific-data",
+    "imageUrl": null,
+    "source": "Carnegie Mellon",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T14:08:12.000Z",
+    "createdAt": "2026-12-23T01:58:29.364Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161825,
+    "title": "Bringing real-time security oversight to AI agents",
+    "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "imageUrl": null,
+    "source": "Google DeepMind",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T14:02:46.000Z",
+    "createdAt": "2026-12-23T01:58:27.921Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161834,
+    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+    "description": null,
+    "url": "https://www.qbitai.com/2026/12/518852.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T12:54:47.000Z",
+    "createdAt": "2026-12-23T01:58:31.817Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161836,
+    "title": "离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉",
+    "description": "要闻提示 1.买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限” 2.DeepSeek 将首次向普通用户收费，但不是包月 3.美参议院通过史上最严AI芯片出口管制法案，中方回应坚决反对 4.魅族前高管李楠放话：烧几万美元Token就能写出华为鸿蒙系统 5.每月收几百块其实挺难！李斌称智驾含在车价里在国内沟通更简单 6.阿里、字节和腾讯正推动缩减与三星和SK海力士的长期内存芯片合同 7.黄仁勋发布年终信向全体员工道歉：我辜负了大家！将努力重新赢得信任 8.OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元 今日头条 买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限” 12 月 21 日消息，据媒体报道，有消费者反映，其购买的电视机尚能正常使用，配套的视频会员权益却被以超出“安全使用期”为由终止。 报道称，2026 年 10 月的一天，许先生像往常一样打开家里的 TCL 电视观看爱奇艺平台视频时，发现陪伴了自己 12 年的“终身会员”再次失效了。他随即与 TCL 厂家沟通，但沟通无果，许先生认为自己的权益受到了损害。 据悉，消费者许先生2014年花约4800元购买TCL L48A71电视，商家承诺爱奇艺“终身会员”。此后会员三次失效：2015年因TCL与爱奇艺合作中止，获补偿荔枝“终身会员”；2016年荔枝会员失效，客服确认可\"终身使用\"后转为奇异果会员；2026年10月第三次失效，客服称电视已超\"安全使用期限\"，不再提供权益。 多位用户投诉类似问题，厂商或以过“安全使用期”“环保使用期”为由拒绝，或要求提供十年前的发票，甚至要求每年回复信息、接受上门核验条形码。据悉，围绕“终身 VIP”，TCL曾于2016年向中国消费者协会致函承诺\"终身VIP\"有效，称此前变卦系播控平台软件升级所致。（中国消费者、IT之家） 国内资讯 DeepSeek 将首次向普通用户收费，但不是包月 12月21日消息，据媒体获悉，DeepSeek 即将在网页和 App 端推出付费功能。不同于主流 AI 助手普遍采用的订阅制，DeepSeek 选择了按量计费。 网页和 App 端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考 DeepS",
+    "url": "https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T11:20:00.000Z",
+    "createdAt": "2026-12-23T01:58:44.421Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161824,
+    "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "description": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+    "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T10:00:00.000Z",
+    "createdAt": "2026-12-23T01:58:26.285Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161837,
+    "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
+    "description": "2026年12月21日，杭州——德睿智药（MindRank）发布Intera（Intelligence Era）生命科学基座模型体系中的结构预测模型InteraFold-2.1及技术报告。 在FoldBench抗体–抗原评测中，InteraFold-2.1在九种方法共同评测的164个结合界面上取得81.10%（DockQ ≥ 0.23，133/164）的预测成功率，较第二名（118/164 = 71.95%，相差15个界面）高出9.15个百分点。 公司同期披露了四类药物、五个自研项目的阶段性实验结果。其中，环肽项目首轮设计的最优细胞活性（IC50）达到67 pM。 抗体项目A首轮设计的代表性抗体与靶点的结合亲和力KD为26 pM。经两轮优化，抗体项目B的亲和力KD为29 pM。 经多轮优化，小分子项目中活性最佳的候选分子在细胞实验中的EC₅₀为880 fM（0.88 pM）。siRNA项目同样经过多轮优化，测得的最低细胞IC₅₀为4 pM。 InteraFold 2.1技术报告： https://intera.mindrank.ai/InteraFold2.1.pdf 抗体与抗原结合界面预测任务： 在FoldBench-AB测评中，同类表现最优 研究团队从FoldBench-AB收录的172个抗体与抗原结合界面中，选取九种方法均有评分的164个界面，对各模型排名第一的预测结构（Top-1）进行比较。DockQ评分越高，表明预测的结合界面与实验结构越接近。 以DockQ ≥ 0.23为标准，InteraFold 2.1成功预测了133个结合界面，成功率较排名第二的Mol-1高出9.15个百分点。 在DockQ ≥ 0.49时，InteraFold-2.1有118个界面达标（71.95%），比Mol-1的101个多17个。在DockQ ≥ 0.80时，InteraFold-2.1有63个界面达标，占全部164个界面的38.41%。 在36个环肽与蛋白质复合物中，27个预测达标，在本次评测的四种方法中居首 研究团队按统一标准对四种方法的首选预测结构重新评分。对齐受体蛋白后，计算预测结构与实验结构之间的环肽主链均方根偏差（RMSD）。 以RMSD ≤ 0.8 Å为标准，InteraFold-2.1在36个复合物中有27个达标（75.00%），比HighFold4的19个（5",
+    "url": "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T08:46:00.000Z",
+    "createdAt": "2026-12-23T01:58:44.421Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Bioengineering",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161838,
+    "title": "从数字化到人工智能，大米和小米创新实践走向国际课堂",
+    "description": "“全球的商学院和学生都有机会从大米和小米的商业模式与洞见中学习。”近日，以中国特殊需要儿童康复服务企业大米和小米为研究对象的三篇系列商业教学案例，由加拿大毅伟商学院（Ivey Business School）旗下出版机构Ivey Publishing 正式出版。 系列案例由昆山杜克大学与加拿大毅伟商学院（Ivey Business School）联合开发。研究团队对大米和小米的发展历程、业务模式、技术创新及组织管理进行了多次访谈与调研，围绕企业数字化转型、大语言模型投资决策以及人工智能驱动的战略变革三个阶段，探讨一家中国康复服务企业如何通过技术创新与组织变革，探索兼顾商业可持续性与社会价值的发展路径，为全球商学院师生提供来自中国特殊需要儿童康复行业的商业研究与教学素材。 从数字化到人工智能，解码社会企业发展路径 专业人才短缺、服务资源分布不均，如何在扩大服务规模的同时保障专业质量，是儿童康复行业面临的共性课题，也是此次系列案例研究的切入点。 此次出版的系列案例聚焦数字化如何推动社会企业规模化发展、社会企业如何在人工智能技术中作出战略投资决策，以及人工智能驱动下的商业模式与组织变革，呈现大米和小米在不同发展阶段的探索与实践。 过去，一线康复师需要通过纸笔记录儿童的课堂表现，督导则需逐一查阅档案、分析数据并调整干预方案。2020年前后，大米和小米加快数字化建设，通过统一数据标准、重构服务流程，逐步实现儿童评估、教学记录、专业督导等环节数字化，在提升服务效率的同时，为跨区域的专业质量管理及规模化发展提供支撑。 而早在2019年，大米和小米就与昆山杜克大学成立联合研究实验室，共同探索大数据、人工智能在孤独症干预领域的应用。2023年底，大米和小米将大语言模型引入康复服务体系。2024年，大米和小米与亚马逊云科技合作，围绕人工智能应用场景、模型优化及多模型协同等方面展开探索，持续推进RICE AI的研发与应用。 目前，RICE AI已应用于儿童能力评估、个性化干预方案制定、AI督导、教学素材生成、家庭干预指导等场景，帮助康复师减少重复性工作，为其更加专注于儿童的个性化干预和互动创造条件。与此同时，大米和小米逐步将内部技术能力向行业开放，探索从提供专业康复服务向赋能行业发展的新路径。 以商业和科技的力量回应社会问题 从2014年创办大米和小米微信公众号，为孤独症家庭提供科普与信",
+    "url": "https://www.leiphone.com/category/industrynews/SBcJhnEa7ZH63Hvc.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T07:16:00.000Z",
+    "createdAt": "2026-12-23T01:58:44.422Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161839,
+    "title": "启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026",
+    "description": "2026 年，12 月 18 日，第九届全球人工智能与机器人大会（GAIR）在深圳前海开幕。这场由雷峰网、AI 科技评论、GAIR 研究院联合主办的年度盛会，汇聚百余位院士专家与产业领军者，聚焦大模型落地真实场景的核心价值。 面对一群既是 AI 从业者、又可能是家长的听众，启鸣达人联席 CEO 李牧青先提出一个问题，“让 AI 直接给孩子一个逻辑完美、完全正确的答案，这算一次成功的 AI 交互吗？” 在他看来，现在的孩子从小就会接触 AI，AI 走进课堂是必然趋势。围绕学生如何同时与老师、AI 互动的当今课题，启鸣达人提出了 “老师 - 学生 - AI”的三元课堂模式 ，探索“人 - AI - 人”协同的教学方式，希望帮老师减负，给学生个性化辅导。 但在真实校园的落地里，他们发现了不少问题。调研显示，72% 的受访老师表示，AI 用到教学之中后，师生间的交流变少了。更隐蔽的问题藏在教学细节里，AI 看似高效地帮学生解出了题目，实际上两头都打了折扣。 “老师特意留给学生推导的关键步骤，被 AI 直接给出了完整答案，教学的本意就跑偏了。学生卡在哪一步、试过哪些方法、最后靠什么做出来的，这些能帮老师判断学情的关键信息，也全都没了。” 李牧青不禁思考，AI 接手一部分教学互动后，师生交流的教学价值该怎么保留？ 在他看来，问题的根源是 AI 读不懂师生之间“没说出来的上下文”。三元课堂的核心，就是解决“上下文”的问题，守住 “交互完整性” 。如何让上下文闭环，并且做好信息的筛采正是他们接下来要重点解决的方向。 演讲最后，李牧青从终身教育的高度提出了一个值得深思的观点，“长期理解，不等于长期记忆”。哪怕 AI 存下孩子从小学到高中的所有学习数据，也不代表真的理解学生。 真正好的教育 AI，要能看见一个孩子从“需要老师带着走”到“只需要一点提示”，再到 “能完全独立推导”的完整成长过程，能读懂师生之间那些影响成长的互动。 这也是他心中 AI 教育最终的方向，做“追随式 AI”。它不是成为课堂的中心，而是始终去理解人、服务于人的成长。 以下是启鸣达人联席 CEO 李牧青演讲的精彩内容，雷峰网作了不改变原意的整理与编辑： 今天大家讨论 AI 人才培养，更多聚焦在大学阶段。我想把视角往前移到 K12。 先请大家想象一个场景。一个学生在教室里，打开 AI，问了一道数学题。AI 给出一份逻",
+    "url": "https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T06:01:00.000Z",
+    "createdAt": "2026-12-23T01:58:44.422Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161840,
+    "title": "20 小时 AI 迭代对标 20 年行业进展，逆矩阵发布自研芯片设计框架 PhysisSilicon",
+    "description": "基于与多家芯片公司的合作，逆矩阵正式发布 PhysisSilicon，一套基于世界模型、面向半导体器件设计与仿真的递归自我改进（RSI）框架。在逆矩阵看来，世界模型的等号右边是物理AI，而非单单只是具身智能。 物理 AI 基座模型能够成为跨越不同物理场景的通用引擎。 从具身智能中的灵巧操作，到半导体器件中精确的电学响应预测，模型从真实世界中学到的物理先验，有望支撑不同尺度、不同精度要求下的物理建模与设计优化。 这项技术瞄准了半导体产业长期面临的研发难题。随着器件性能要求不断提升，设计参数与制造工艺之间的耦合日益复杂，如何在有限的研发周期内，找到兼顾性能、成本与可制造性的设计方案，成为半导体企业提升研发效率与产品竞争力的关键。 12 月 17 日，逆矩阵在汇聚半导体产业链上下游头部企业的芯联资本 2026 投资人年会上首次展示了这一成果。目前，逆矩阵正与多家芯片公司合作，将世界模型引入功率器件研发流程，推动候选设计从仿真验证走向实际制造。 图01-芯联资本2026投资人年会现场 约 20 小时的自主迭代，对标行业 20 年间的性能进展 从客户提出产品规格到首批样品交付，半导体企业能否赶上客户的选型窗口，往往取决于工程师能多快找到符合要求的设计。以屏蔽栅沟槽功率器件（SGT MOSFET）为例，工程师既要降低导通电阻、减少电能损耗，又要保证器件耐压达标，并满足制造工艺的要求。 难点在于，在实际的优化过程中，工程师往往要同时调整 8 到 12 个连续参数。每改一轮设计，都要重复大量的计算和判断。下一组参数怎么选，很大程度上靠工程师的经验和反复试错。 在这次分层掺杂设计中，PhysisSilicon 选取了十二个连续参数。与均匀掺杂设计相比，多出来的四个参数，两个决定相邻层的掺杂浓度比，两个决定各层的厚度占比。假设每个参数仅取十档，在施加几何约束之前，八个参数就有一亿种组合，十二个参数则有一万亿种理论组合。 图02-SGT晶胞的12个设计参数 PhysisSilicon 正在探索一种新的研发模式。依托世界模型对物理状态的精准预测，工程师能够在有限的时间和计算资源下，探索更广阔的设计空间。每一次仿真与验证所积累的数据，也能成为后续设计可复用的经验。 据逆矩阵披露，在满足 30 V 耐压要求的前提下，PhysisSilicon 仅用 19 小时 51 分，便将 SGT 功率器件",
+    "url": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T05:47:00.000Z",
+    "createdAt": "2026-12-23T01:58:44.422Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161835,
+    "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+    "description": "本来只是查个小漏洞，结果一路追到了1996年",
+    "url": "https://www.qbitai.com/2026/12/518752.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T05:18:11.000Z",
+    "createdAt": "2026-12-23T01:58:31.817Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161841,
+    "title": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026",
+    "description": "渲染器与规划器都是应用， 只有模拟器是核心枢纽。 作者｜吴优 编辑｜董子博 2026年12月18-19日，第九届 GAIR 全球人工智能与机器人大会在深圳·前海华侨城 JW 万豪酒店举行，本届主题为「AIR 十年之约」。 作为 AI 产学研投界的标杆盛会，GAIR 自 2016 年雷峰网创办以来，始终坚守「传承+创新」内核，致力于连接技术前沿与产业实践。本届由高文院士、徐扬生院士任指导委员会主席，清华大学计算机系教授杨士强任大会主席，设主论坛与六大平行论坛；参会者包含 10 位中外院士、22 位世界级 Fellow、5 位万亿级企业首席科学家，2000 人以上现场参会，线上覆盖千万级。 19 日上午 9 点，欧洲科学院外籍院士、同济大学计算机学院院长、考拉悠然董事长申恒涛以《世界模型：下一波 AI 浪潮》为世界模型论坛开场。申恒涛在演讲中判断，AI 已从理解语言走向理解物理世界，世界模型是跨越数字世界与物理世界的基石；三类技术路线中，渲染器与规划器都是应用， 只有模拟器是核心枢纽 ；把模拟器做实，靠的是连续迭代，以及从「评测成功」转向「评测失败」的新基准。 以下是申恒涛演讲的精彩内容，雷峰网作了不改变原意的整理与编辑： 一、AI 已经彻底改变了数学，下一个被改变的是物理世界 感谢大会的邀请，很高兴有机会和各位做技术交流。我是申恒涛，来自同济大学，也创办了考拉悠然——一家成都的 AI 企业。今天和大家聊聊世界模型。 人工智能作为国家战略已经推行多年，近一两年又出现新变化：去年国家在推智能体，今年「十五五」规划把具身、低空列为重点产业领域；世界模型的标准也已启动制定，并在多个场景开展示范。国家层面，无论表述、标准还是产业，都在快速推进。 聚焦到世界模型：下一场变革是从理解语言到理解物理世界。现有模型主要通过视觉感知物理世界，但还不足够，世界模型是这场变革的核心载体。人类智能从细胞开始演化，首先是与物理世界交互产生智能；人与人之间有了语言，再不断与物理世界交互，达到言行合一，人类社会才不断向前。对人类智能已有足够了解、语言智能足够强大之后，下一步就是如何与物理世界交互、理解物理世界。 世界模型赋能的产业规模，几年后有望达到几十万亿美元。从语言世界到物理世界需要新的技术，世界模型被认为是跨越数字世界到物理世界的基石。 二、世界模型做三件事：感知与压缩、想象与预演、规划与执行",
+    "url": "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T03:54:00.000Z",
+    "createdAt": "2026-12-23T01:58:44.422Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161842,
+    "title": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
+    "description": "用代码搭骨架，用生成填血肉。 作者丨 邓哲敏 编辑丨 齐铖湧 视频生成模型已经能造出可以漫游的世界，那一个三维世界，还需要被一行行代码搭出来吗？12月19日，在雷峰网 GAIR 2026 的世界模型分论坛上，香港科技大学助理教授刘缘给出了他的答案。 刘缘博士毕业于香港大学，师从王文平、Taku Komura，后在南洋理工大学刘子纬课题组做博士后，如今在香港科技大学综合系统与设计学部领衔智能图形实验室。 他是三维视觉与图形学领域里，少数同时做重建、生成和智能体三件事的人，参与主导的 NeuS、Wonder3D、SyncDreamer、Diffusion as Shader，是这个方向绕不开的工作。2026 年，刘缘获亚洲图形学学会青年学者奖，并入选 2025-2026 全球前 2% 顶尖科学家。 在演讲中，刘缘梳理了智能体工作流与生成式渲染两条路线。他的核心判断是， 未来的世界模型应该是一个混合体 ，上面用编码智能体调用图形引擎构建可编辑的三维场景，下面用生成式渲染补出照片级真实的外观。 以下为刘缘的现场演讲内容，雷峰网进行了不改变原意的编辑整理： 大家好，我是刘缘，来自香港科技大学。今天讲的是怎么创建和渲染一个三维世界，主要聊两个东西：一个是怎么用智能体工作流来构建世界，另一个是怎么用生成式渲染来做渲染。 从 9 月份 Astra 第一版发布开始，大家就做了一大堆 demo，说 Astra 自己就能构建很强的三维世界。另一个对应的方向是视频生成，像 Genie 3，它们可以创造一个能漫游的世界，还能创造高质量的外观内容。 这两条路线不一样。视频生成更多是自底向上的形式，从像素空间的规律建模出发去构建世界，逐步把世界补充出来；agent 则是通过调用图形引擎去组建空间关系，最后得到三维世界，更像自顶向下的形式，从一个高层的语义层面出发去构建世界。 我觉得未来一个世界模型，应该是一个 混合 的形式，上面用大语言模型的 agent 去调用图形引擎，做建模、动画、仿真，构建出一个可编辑的三维场景；下面再接入视频生成，做生成式渲染，直接在像素空间上构建真实的外观。现在大家也都意识到，这可能是一个很有前景的方向。 我自己做图形学比较多，所以习惯把上面那部分叫图形智能体，因为它调用的是 Blender、仿真这些图形学里做了很多年的东西；下面的我更喜欢叫生成式渲染，因为它是一种用生",
+    "url": "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-22T03:13:00.000Z",
+    "createdAt": "2026-12-23T01:58:44.422Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161830,
+    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+    "description": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-21T23:43:48.000Z",
+    "createdAt": "2026-12-23T01:58:28.700Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161831,
+    "title": "NASA Awards Contracts to Expand Moon Base Development",
+    "description": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface [&#8230;]",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-21T22:06:50.000Z",
+    "createdAt": "2026-12-23T01:58:28.700Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161819,
     "title": "Hardening Neural Networks for Space",
     "description": "&lt;p&gt;With recent &lt;a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\"&gt;excitement&lt;/a&gt; on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce &lt;a href=\"https://arxiv.org/abs/2610.27621\"&gt;Projection Healing&lt;/a&gt;, a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability.&lt;/p&gt; &lt;!--more--&gt; &lt;p class=\"post-origin\"&gt;This post is based on the paper",
@@ -31,6 +355,25 @@
     "region": "Global",
     "topic": "Chips & Compute",
     "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161832,
+    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+    "description": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-21T20:28:21.000Z",
+    "createdAt": "2026-12-23T01:58:28.700Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
       "WeChat Deep Dive"
     ]
   },

@@ -1,5 +1,200 @@
 [
   {
+    "id": 2161845,
+    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+    "description": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T22:42:08.000Z",
+    "createdAt": "2026-12-24T02:16:41.185Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161846,
+    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+    "description": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]",
+    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T17:00:09.000Z",
+    "createdAt": "2026-12-24T02:16:41.185Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161847,
+    "title": "NASA&#8217;s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+    "description": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]",
+    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T16:02:41.000Z",
+    "createdAt": "2026-12-24T02:16:41.185Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161848,
+    "title": "Christmas in Low Earth Orbit",
+    "description": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption &#8221; It&#8217;s beginning to look a lot like Christmas in low Earth orbit&#8230;.&#8221; International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up [&#8230;]",
+    "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+    "imageUrl": null,
+    "source": "NASA",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T15:53:02.000Z",
+    "createdAt": "2026-12-24T02:16:41.185Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Space & Aerospace",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161844,
+    "title": "The Top 5 Robotics Stories of 2026",
+    "description": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving all sorts of problems that arguably robots don’t need to be (and aren’t particularly suitable for) solving, but we’re also starting to see a reaction to all of the ungrounded hype of 2024 and 2025. And there has been a huge amount of progress. Things are a little bit slower, though, and perhaps even a little bit saner, with less of “humanoids will do everything any day now” and more of realistic, targeted applications. Which, after all, is what robots are best at. Still. I promise. So what about 2027? My hope is that the hard questions will get harder, and we’ll be doing our best to keep asking them, and pushing robotics companies for actual answers. We won’t be neglecting our research coverage, either: We’ll be at ICRA in Seoul in May and IROS in Flo",
+    "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+    "imageUrl": null,
+    "source": "IEEE Spectrum Robotics",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T15:00:02.000Z",
+    "createdAt": "2026-12-24T02:16:41.075Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161843,
+    "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+    "description": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+    "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+    "imageUrl": null,
+    "source": "MIT AI",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T14:40:00.000Z",
+    "createdAt": "2026-12-24T02:16:39.255Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161849,
+    "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+    "description": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+    "url": "https://www.qbitai.com/2026/12/519067.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T10:32:35.000Z",
+    "createdAt": "2026-12-24T02:16:44.514Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161852,
+    "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+    "description": "12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。 早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。 12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布 通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。 据物原科技披露，TensorAxiom 已在 12 个领域的 30 项仿真任务中达到工业级精度，仿真速度可达传统数值求解器的约 1,000 倍。 在与 GPT Astra 协同开展的 10 项工程设计任务中，每项任务均在 20 分钟内完成闭环优化。团队还开展了实物对照实验，检验 AI 优化设计在真实世界中的表现。 一、从八类物理公理出发，一个基础模型跨越多个物理领域 物理仿真是现代工业研发的重要基础设施。从飞机设计、汽车制造，到能源系统和半导体制造，工程师需要借助物理仿真，在产品投入生产之前预测其实际性能。 经过几十年的发展，工业仿真已经形成高度专业化的软件体系。不同物理问题往往对应着不同的控制方程、数值方法和求解器。与此同时，高精度仿真长期伴随着高昂的计算成本，限制了工程师在有限研发周期内能够探索的设计空间。 近年来，深度学习为物理仿真带来了显著的效率提升，但许多 AI 仿真模型仍然围绕特定任务展开。一个擅长预测汽车空气动力学的模型，在面对芯片散热问题时，往往需要重新准备数据，甚至从头训练。 如果每进入一个新的工程领域，都需要重新生产大量数据、开发一套专用模型，物理 AI 的规模化优势就很难得到充分发挥。 物原科技从物理学的第一性原理出发，寻找不同物理现象背后共有的基本规律。例如，芯片中的热量传递与赛车周围的空气流动，看似相距甚远，却都涉及扩散机制。类似的共性也广泛存在于航空航天、能源、船舶工程等领域。 基于这一思路，团队从大量控制方程和工程应用问题中归纳出八类基本物理机制，将其称为「物理公理」（Axioms），并围绕这些机制构建了包含 超过一亿个仿真样本、覆盖 100 多万种三维几",
+    "url": "https://www.leiphone.com/category/industrynews/SnglVzdmhInusNy0.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T07:49:00.000Z",
+    "createdAt": "2026-12-24T02:16:57.349Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Chips & Compute",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161853,
+    "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
+    "description": "12月23日，记者获悉，凌迪科技（Style3D）嵌入Newton的物理仿真引擎SolverStyle3D 迎来了重大升级，全面支持机器人场景的仿真——提供了一套全新的刚体-柔体双向耦合的求解器方案。开发者可以在Newton中搭建机器人训练场景，调用凌迪的引擎，计算机器人接触布料、软体等物品时的运动和形变。 凌迪在开源文档中公布了一段仿真示例，一台机械臂夹住装有5个苹果的布袋提手，把袋子提起来，左右摆动、上下颠动后放回台面。引擎要同时算出机械臂的动作、布袋的变形，以及苹果在袋中的滚动。 机器人要学会叠衣服、铺床、拿取软包装物品，都要先做这类计算。拿起一个杯子，主要考虑杯子的位置、朝向和受力。拿起一件衣服，还要算出布料怎样折叠、下垂，以及布料各部分之间的接触和摩擦。凌迪科技首席科学家王华民认为，“仿真从来不是真机的平替，而是泛化能力的基础大语言模型有互联网，物理AI没有”，机器人操作这类物体的数据很难靠真机大量采集，需要靠仿真生成，前提是算得准。机器人会叠普通衬衫，换成丝绸衣服也照样会叠。 Newton由英伟达、Google DeepMind和迪士尼研究院共同发起。它把多种物理求解器放在同一套场景描述下，开发者可以按任务选用，也可以组合使用。英伟达已在今年发布的机器人仿真平台Isaac Sim 6.0和训练框架Isaac Lab 3.0中加入对Newton的支持，其中Isaac Sim为实验性支持。凌迪是Newton的早期开发者之一，Newton官方列出的求解器中，布料求解器由凌迪开发。 此次升级后，SolverStyle3D在布料解算的基础上加入了刚体解算，两者之间的作用力可以双向传递，布袋把苹果提起来，苹果的重量也在拉扯布袋。升级后能处理的对象也更多，可以同时计算布料、软体、颗粒、刚体和机器人关节，且一直支持多个场景并行运行，用于强化学习训练。 凌迪方面称，SolverStyle3D与公司今年2月发布的物理AI高质量数据基座SynReal中物理仿真引擎技术同源。据凌迪介绍，银河通用在今年春晚亮相的叠衣服机器人，部分技术来自凌迪。 凌迪科技成立于2015年，长期为服装品牌和制造商提供AI+3D数字化研发全链路工具，2024年开始进入具身智能领域。创始人兼CEO刘郴表示，凌迪的目标是成为物理AI的高质量数据基座，“全球都在给机器人搭训练场，但训练场里不能只有硬的东西”",
+    "url": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
+    "imageUrl": null,
+    "source": "雷锋网",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T06:37:00.000Z",
+    "createdAt": "2026-12-24T02:16:57.349Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Xiaohongshu Explainer",
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161850,
+    "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+    "description": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+    "url": "https://www.qbitai.com/2026/12/518952.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T05:21:23.000Z",
+    "createdAt": "2026-12-24T02:16:44.514Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Bioengineering",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161851,
+    "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+    "description": "虚拟细胞研发的新药正式进入人体试验阶段。",
+    "url": "https://www.qbitai.com/2026/12/518946.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-23T04:53:46.000Z",
+    "createdAt": "2026-12-24T02:16:44.515Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Education & Future Skills",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161826,
     "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
     "description": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [&#8230;]",

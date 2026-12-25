@@ -1,5 +1,58 @@
 [
   {
+    "id": 2161854,
+    "title": "Humanoid Robots Take a Step Back From Legs",
+    "description": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective customers wary. Some robotics companies are therefore taking a different approach: robots with humanlike upper bodies but wheeled bases instead of legs and feet. Such designs aren’t ideal for deployment in less structured environments like homes, which are full of such things as stairs and narrow doorways, but they’re well suited for more predictable environments like factories and warehouses. The hope",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "imageUrl": null,
+    "source": "IEEE Spectrum Robotics",
+    "categoryId": null,
+    "publishedAt": "2026-12-24T14:00:03.000Z",
+    "createdAt": "2026-12-25T02:12:23.279Z",
+    "language": "en",
+    "region": "Global",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161855,
+    "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+    "description": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+    "url": "https://www.qbitai.com/2026/12/519232.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-24T06:59:29.000Z",
+    "createdAt": "2026-12-25T02:12:27.588Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "Robotics & Embodied AI",
+    "contentFormats": [
+      "Short Video",
+      "WeChat Deep Dive"
+    ]
+  },
+  {
+    "id": 2161856,
+    "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+    "description": "通用AI的工业化改造",
+    "url": "https://www.qbitai.com/2026/12/519077.html",
+    "imageUrl": null,
+    "source": "量子位",
+    "categoryId": null,
+    "publishedAt": "2026-12-24T04:05:53.000Z",
+    "createdAt": "2026-12-25T02:12:27.588Z",
+    "language": "zh",
+    "region": "China",
+    "topic": "AI Models & Agents",
+    "contentFormats": [
+      "WeChat Deep Dive"
+    ]
+  },
+  {
     "id": 2161845,
     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
     "description": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
